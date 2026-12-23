@@ -1,0 +1,6 @@
+{
+  "name": "Moti Mata Cricket Club",
+  "description": "Official premier cricket tournament hub, 4-step player registration portal, approved player gallery with Digital Player ID cards, and admin control dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,724 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4-Step Player Registration — Moti Mata Cricket Club</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7800b1fc87960166===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy-blue': '#0A1E4D',
+        'on-navy-blue': '#FFFFFF',
+        'royal-blue': '#1D4ED8',
+        'on-royal-blue': '#FFFFFF',
+        'golden-yellow': '#FACC15',
+        'on-golden-yellow': '#0A1E4D',
+        'crimson-red': '#DC2626',
+        'on-crimson-red': '#FFFFFF',
+        'success-green': '#15803D',
+        'on-success-green': '#FFFFFF',
+        'warning-amber': '#B45309',
+        'on-warning-amber': '#FFFFFF',
+        'light-primary': '#0A1E4D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#162D66',
+        'light-on-primary-container': '#DBE1FF',
+        'light-secondary': '#1D4ED8',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DBE1FF',
+        'light-on-secondary-container': '#001551',
+        'light-tertiary': '#93000B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDAD6',
+        'light-on-tertiary-container': '#410002',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF8FD',
+        'light-on-background': '#1B1B1F',
+        'light-surface': '#FBF8FD',
+        'light-surface-dim': '#DBD9DE',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F7',
+        'light-surface-container': '#EFEDF2',
+        'light-surface-container-high': '#E9E7EC',
+        'light-surface-container-highest': '#E4E2E6',
+        'light-on-surface': '#1B1B1F',
+        'light-surface-variant': '#E2E2EC',
+        'light-on-surface-variant': '#45464F',
+        'light-outline': '#757680',
+        'light-outline-variant': '#C5C6D0',
+        'light-inverse-surface': '#303034',
+        'light-inverse-on-surface': '#F2F0F5',
+        'light-inverse-primary': '#B4C5FD',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Oswald"', 'sans-serif'],
+        'headline': ['"Oswald"', 'sans-serif'],
+        'title': ['"Lexend"', 'sans-serif'],
+        'body': ['"Lexend"', 'sans-serif'],
+        'label': ['"Lexend"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Club Header -->
+    <header class="sticky top-0 z-40 bg-navy-blue text-on-navy-blue border-b border-light-primary-container shadow-md">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-3 flex items-center justify-between gap-4">
+        <a href="../moti-mata-home/MotiMataHome.html" class="flex items-center gap-2.5 min-w-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOjHvGigCzMFjvxc8Ebdigrsi6LTg36UsVC4ROLv9mADGJ71z7X_JPZh-aChm_2Cs6y035aJ99Njz6VfsGwSKHrk8RE-VLFQ91mneXVz6DFezhouO9KW9W59YdoJwN1pv2SRIwNmiqR5_PdLFUYdTK7qI_y2xJ2dVkYpnTMNY2z9uifInAgDlnJcwHKBgWVy_YfQv7lM98uxkSJaOwBbiABMI1EoJnwWhFxyNsZ7wGUDt9aQ" alt="Moti Mata Cricket Club Emblem" class="w-10 h-10 sm:w-12 sm:h-12 rounded-full object-cover border-2 border-golden-yellow bg-light-surface-container-lowest shrink-0" data-stitch-original-src="a2e2dc04956b13af===../../images/club_logo.jpg">
+          <div class="flex flex-col min-w-0">
+            <span class="font-display text-title-md sm:text-headline-md text-golden-yellow tracking-wide uppercase leading-none">MOTI MATA CRICKET CLUB</span>
+            <span class="font-label text-label-sm text-light-on-primary-container tracking-wider uppercase mt-1">Together We Play, Together We Win</span>
+          </div>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-2" aria-label="Main Navigation">
+          <a href="../moti-mata-home/MotiMataHome.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-on-navy-blue hover:bg-light-primary-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">home</span>
+            <span>Home</span>
+          </a>
+          <a href="../moti-mata-home/MotiMataHome.html#tournament" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-on-navy-blue hover:bg-light-primary-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">emoji_events</span>
+            <span>Tournament</span>
+          </a>
+          <a href="PlayerRegistration.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-golden-yellow text-on-golden-yellow font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">how_to_reg</span>
+            <span>Register</span>
+          </a>
+          <a href="../player-gallery-profile/PlayerGalleryAndProfile.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-on-navy-blue hover:bg-light-primary-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">groups</span>
+            <span>Player Gallery</span>
+          </a>
+          <a href="../admin-dashboard/AdminDashboard.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-golden-yellow text-golden-yellow hover:bg-golden-yellow hover:text-on-golden-yellow font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">admin_panel_settings</span>
+            <span>Admin Login</span>
+          </a>
+        </nav>
+
+        <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-primary-container text-on-navy-blue">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+      <div id="mobileMenu" hidden class="lg:hidden bg-light-primary-container border-t border-navy-blue px-gutter-md py-4 flex flex-col gap-2">
+        <a href="../moti-mata-home/MotiMataHome.html" class="px-4 py-2.5 rounded-full text-on-navy-blue hover:bg-navy-blue font-label text-label-lg">Home</a>
+        <a href="PlayerRegistration.html" class="px-4 py-2.5 rounded-full bg-golden-yellow text-on-golden-yellow font-label text-label-lg">Player Registration (₹401)</a>
+        <a href="../player-gallery-profile/PlayerGalleryAndProfile.html" class="px-4 py-2.5 rounded-full text-on-navy-blue hover:bg-navy-blue font-label text-label-lg">Player Gallery</a>
+        <a href="../admin-dashboard/AdminDashboard.html" class="px-4 py-2.5 rounded-full text-golden-yellow hover:bg-navy-blue font-label text-label-lg">Admin Login</a>
+      </div>
+    </header>
+
+    <!-- 4-Step Progress Bar -->
+    <section class="bg-light-surface-container-lowest border-b border-light-outline-variant shadow-sm">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-4">
+        <div class="flex flex-wrap items-center justify-center gap-3 md:gap-6">
+          <button type="button" data-step-nav="1" class="step-pill inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-royal-blue text-on-royal-blue font-label text-label-lg">
+            <span class="w-6 h-6 rounded-full bg-golden-yellow text-on-golden-yellow flex items-center justify-center font-mono text-label-sm font-bold">1</span>
+            <span>Player Details</span>
+          </button>
+          <span class="material-symbols-outlined text-light-on-surface-variant hidden sm:inline" aria-hidden="true">chevron_right</span>
+          <button type="button" data-step-nav="2" class="step-pill inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-light-surface-container text-navy-blue font-label text-label-lg">
+            <span class="w-6 h-6 rounded-full bg-navy-blue text-on-navy-blue flex items-center justify-center font-mono text-label-sm font-bold">2</span>
+            <span>Photo &amp; Aadhaar</span>
+          </button>
+          <span class="material-symbols-outlined text-light-on-surface-variant hidden sm:inline" aria-hidden="true">chevron_right</span>
+          <button type="button" data-step-nav="3" class="step-pill inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-light-surface-container text-navy-blue font-label text-label-lg">
+            <span class="w-6 h-6 rounded-full bg-navy-blue text-on-navy-blue flex items-center justify-center font-mono text-label-sm font-bold">3</span>
+            <span>Cricket &amp; Jersey</span>
+          </button>
+          <span class="material-symbols-outlined text-light-on-surface-variant hidden sm:inline" aria-hidden="true">chevron_right</span>
+          <button type="button" data-step-nav="4" class="step-pill inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-light-surface-container text-navy-blue font-label text-label-lg">
+            <span class="w-6 h-6 rounded-full bg-navy-blue text-on-navy-blue flex items-center justify-center font-mono text-label-sm font-bold">4</span>
+            <span>Payment (₹401)</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main 3-Column Registration Workspace (matching Poster Architecture) -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-page-margin py-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+      <!-- Left Sidebar: Club Features -->
+      <aside class="lg:col-span-3 bg-navy-blue text-on-navy-blue rounded-md p-5 shadow-sm flex flex-col gap-4">
+        <h2 class="font-headline text-headline-md text-golden-yellow border-b border-light-primary-container pb-2">Club Features</h2>
+        <nav class="flex flex-col gap-2" aria-label="Club Quick Links">
+          <a href="../moti-mata-home/MotiMataHome.html#tournament" class="flex items-center gap-3 px-3 py-2 rounded hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-golden-yellow" aria-hidden="true">emoji_events</span>
+            <span class="font-label text-label-lg">Tournament Updates</span>
+          </a>
+          <a href="../moti-mata-home/MotiMataHome.html#schedule" class="flex items-center gap-3 px-3 py-2 rounded hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-golden-yellow" aria-hidden="true">calendar_today</span>
+            <span class="font-label text-label-lg">Upcoming Matches</span>
+          </a>
+          <a href="../player-gallery-profile/PlayerGalleryAndProfile.html" class="flex items-center gap-3 px-3 py-2 rounded hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-golden-yellow" aria-hidden="true">groups</span>
+            <span class="font-label text-label-lg">Player Gallery</span>
+          </a>
+          <a href="../moti-mata-home/MotiMataHome.html#schedule" class="flex items-center gap-3 px-3 py-2 rounded hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-golden-yellow" aria-hidden="true">leaderboard</span>
+            <span class="font-label text-label-lg">Results &amp; Points</span>
+          </a>
+          <a href="https://wa.me/919579326524" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 px-3 py-2 rounded hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-golden-yellow" aria-hidden="true">call</span>
+            <span class="font-label text-label-lg">Contact Us</span>
+          </a>
+        </nav>
+        <div class="mt-2 pt-4 border-t border-light-primary-container">
+          <p class="font-headline text-headline-md text-golden-yellow italic">Cricket Beyond Limits...</p>
+          <p class="font-body text-label-sm text-light-on-primary-container mt-1">Admin WhatsApp Alerts: +91 9579326524</p>
+        </div>
+      </aside>
+
+      <!-- Center: 4-Step Interactive Registration Form -->
+      <section class="lg:col-span-6 bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-sm overflow-hidden">
+        <header class="bg-navy-blue text-on-navy-blue px-6 py-4 flex items-center justify-between">
+          <div class="flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-golden-yellow text-2xl" aria-hidden="true">group_add</span>
+            <h1 class="font-title text-title-lg" id="stepHeaderTitle">Step 1: Personal Details</h1>
+          </div>
+          <span class="font-mono text-mono-md text-golden-yellow tabular-nums" id="stepCounter">1 / 4</span>
+        </header>
+
+        <form id="registrationForm" class="p-6 flex flex-col gap-6" novalidate>
+          <!-- Validation Alert -->
+          <div id="formAlert" hidden role="alert" class="p-3.5 rounded bg-light-error-container text-light-on-error-container border border-crimson-red font-body text-body-md flex items-center gap-2">
+            <span class="material-symbols-outlined text-crimson-red" aria-hidden="true">error</span>
+            <span id="formAlertText">Please complete all mandatory fields marked with *.</span>
+          </div>
+
+          <!-- STEP 1: PERSONAL DETAILS -->
+          <div id="step-1" class="step-panel grid grid-cols-1 md:grid-cols-2 gap-4">
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-lg text-navy-blue"><span class="text-crimson-red">*</span> Full Name</span>
+              <input id="fullName" type="text" required placeholder="Enter Player Full Name" class="rounded border border-light-outline-variant px-3 py-2 text-body-md focus:border-royal-blue focus:ring-royal-blue">
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-lg text-navy-blue"><span class="text-crimson-red">*</span> Father&#39;s Name</span>
+              <input id="fatherName" type="text" required placeholder="Enter Father&#39;s Name" class="rounded border border-light-outline-variant px-3 py-2 text-body-md focus:border-royal-blue focus:ring-royal-blue">
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-lg text-navy-blue"><span class="text-crimson-red">*</span> Date of Birth</span>
+              <input id="dob" type="date" required class="rounded border border-light-outline-variant px-3 py-2 text-body-md focus:border-royal-blue focus:ring-royal-blue">
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-lg text-navy-blue"><span class="text-crimson-red">*</span> Gender</span>
+              <select id="gender" required class="rounded border border-light-outline-variant px-3 py-2 text-body-md focus:border-royal-blue focus:ring-royal-blue">
+                <option value>Select Gender</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Other">Other</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-lg text-navy-blue"><span class="text-crimson-red">*</span> Mobile Number</span>
+              <input id="mobile" type="tel" required inputmode="numeric" placeholder="10-digit Mobile Number" class="rounded border border-light-outline-variant px-3 py-2 text-body-md focus:border-royal-blue focus:ring-royal-blue">
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-lg text-navy-blue"><span class="text-crimson-red">*</span> WhatsApp Number</span>
+              <input id="whatsapp" type="tel" required inputmode="numeric" placeholder="10-digit WhatsApp Number" class="rounded border border-light-outline-variant px-3 py-2 text-body-md focus:border-royal-blue focus:ring-royal-blue">
+            </label>
+            <label class="flex flex-col gap-1 md:col-span-2">
+              <span class="font-label text-label-lg text-navy-blue"><span class="text-crimson-red">*</span> Email Address</span>
+              <input id="email" type="email" required placeholder="player@example.com" class="rounded border border-light-outline-variant px-3 py-2 text-body-md focus:border-royal-blue focus:ring-royal-blue">
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-lg text-navy-blue"><span class="text-crimson-red">*</span> Village / City</span>
+              <input id="village" type="text" required placeholder="Enter Village or City" class="rounded border border-light-outline-variant px-3 py-2 text-body-md focus:border-royal-blue focus:ring-royal-blue">
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-lg text-navy-blue"><span class="text-crimson-red">*</span> Taluka</span>
+              <input id="taluka" type="text" required placeholder="Enter Taluka" class="rounded border border-light-outline-variant px-3 py-2 text-body-md focus:border-royal-blue focus:ring-royal-blue">
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-lg text-navy-blue"><span class="text-crimson-red">*</span> District</span>
+              <input id="district" type="text" required placeholder="Enter District" class="rounded border border-light-outline-variant px-3 py-2 text-body-md focus:border-royal-blue focus:ring-royal-blue">
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-lg text-navy-blue"><span class="text-crimson-red">*</span> State</span>
+              <input id="state" type="text" required placeholder="Enter State" class="rounded border border-light-outline-variant px-3 py-2 text-body-md focus:border-royal-blue focus:ring-royal-blue">
+            </label>
+            <label class="flex flex-col gap-1 md:col-span-2">
+              <span class="font-label text-label-lg text-navy-blue"><span class="text-crimson-red">*</span> Full Residential Address</span>
+              <textarea id="fullAddress" rows="2" required placeholder="House No, Street, Landmark, Pin Code" class="rounded border border-light-outline-variant px-3 py-2 text-body-md focus:border-royal-blue focus:ring-royal-blue"></textarea>
+            </label>
+            <label class="flex flex-col gap-1 md:col-span-2">
+              <span class="font-label text-label-lg text-navy-blue"><span class="text-crimson-red">*</span> Emergency Contact Number</span>
+              <input id="emergencyContact" type="tel" required inputmode="numeric" placeholder="Parent / Guardian Mobile Number" class="rounded border border-light-outline-variant px-3 py-2 text-body-md focus:border-royal-blue focus:ring-royal-blue">
+            </label>
+            <div class="md:col-span-2 flex justify-end pt-2">
+              <button type="button" onclick="goToStep(2)" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-royal-blue text-on-royal-blue font-label text-label-lg hover:bg-navy-blue transition-colors duration-state-change">
+                <span>Next Step: Photo &amp; Identity</span>
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- STEP 2: PLAYER PHOTO AND IDENTITY -->
+          <div id="step-2" hidden class="step-panel flex flex-col gap-6">
+            <!-- Passport Size Photo -->
+            <div class="p-4 rounded-md border border-light-outline-variant bg-light-surface-container-low flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-lg text-navy-blue"><span class="text-crimson-red">*</span> Passport Size Photograph</span>
+                <span class="font-body text-label-sm text-light-on-surface-variant">JPG, JPEG, PNG supported • Shown on Digital ID Card</span>
+                <div class="flex flex-wrap items-center gap-2 mt-2">
+                  <label class="cursor-pointer inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-royal-blue text-on-royal-blue font-label text-label-sm hover:bg-navy-blue">
+                    <span class="material-symbols-outlined text-sm" aria-hidden="true">upload</span>
+                    <span>Upload / Change Photo</span>
+                    <input id="passportInput" type="file" accept=".jpg,.jpeg,.png" class="hidden" onchange="previewPhoto(this, &#39;passportPreview&#39;, &#39;passportRemoveBtn&#39;)">
+                  </label>
+                  <button id="passportRemoveBtn" type="button" hidden onclick="clearPhoto(&#39;passportInput&#39;, &#39;passportPreview&#39;, &#39;passportRemoveBtn&#39;)" class="inline-flex items-center gap-1 px-3 py-2 rounded-full bg-crimson-red text-on-crimson-red font-label text-label-sm">Remove</button>
+                </div>
+              </div>
+              <img id="passportPreview" src="https://lh3.googleusercontent.com/aida/ALJJyrCmsf-zywStXL42jbtQYQGJcR5mIbH9l6wUR3_c7xHxWWSY0XamzWtKKgdATbB5EWiMD-kY196IMwMaxbtSycM6wugyWP74lW2QdZF8UI3EZCF9y8EuyVPbQGgC_k2S5yiYtq4DgtW7qmg6pAdxGXNhUvXtLBP_cnDDOBg8ltkg_bcXUE-0lApp4DgjnxBh5m0_bs8-Nd93_PNsbHt3RoeVoua-eKqpw3MVwTtCdJXmZ1b_Vxy-" alt="Passport Photo Preview" class="w-24 h-28 rounded object-cover border-2 border-navy-blue bg-light-surface-container-lowest" data-stitch-original-src="13ed4d0692ea5406===../../images/player_rohit.jpg">
+            </div>
+
+            <!-- Full-size Player Photograph -->
+            <div class="p-4 rounded-md border border-light-outline-variant bg-light-surface-container-low flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-lg text-navy-blue">Additional Full-Size Player Photo</span>
+                <span class="font-body text-label-sm text-light-on-surface-variant">Action or standing photo • Preview before submission</span>
+                <label class="cursor-pointer inline-flex items-center gap-1.5 self-start px-4 py-2 rounded-full bg-navy-blue text-on-navy-blue font-label text-label-sm mt-2">
+                  <span class="material-symbols-outlined text-sm" aria-hidden="true">add_a_photo</span>
+                  <span>Choose Full-Size Photo</span>
+                  <input id="fullPhotoInput" type="file" accept=".jpg,.jpeg,.png" class="hidden" onchange="previewPhoto(this, &#39;fullPhotoPreview&#39;)">
+                </label>
+              </div>
+              <img id="fullPhotoPreview" src="https://lh3.googleusercontent.com/aida/ALJJyrAe2sVlRWBLIFmRpAN1KN2yaJ8tzc0J5O__z8Ur074qJcRWzyn6HCgS4h49LZDkWtBD0NqaVWlWSGcpnoHVJWMepSCwyp4OWWCo_IW9MXryIE8nRdhSR0Ll9FztRXHn8uUiNMcDjjIop986ADkCx67cjzlYVRObD6JHlKZnhnilsrTr3EgWdoMYrxe7Uti58Rk-9Erl3eu-qEcvANd_tGnLc6lIEAea6wk-i85fo0dviHHiAxslXg" alt="Full Size Photo Preview" class="w-24 h-28 rounded object-cover border border-light-outline-variant bg-light-surface-container-lowest" data-stitch-original-src="376dbb9463c5141c===../../images/player_arjun.jpg">
+            </div>
+
+            <!-- Aadhaar Upload -->
+            <div class="p-4 rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex flex-col gap-4">
+              <div class="flex items-center justify-between flex-wrap gap-2">
+                <span class="font-label text-label-lg text-navy-blue"><span class="text-crimson-red">*</span> Aadhaar Card Upload (Front &amp; Back)</span>
+                <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-navy-blue text-golden-yellow font-label text-label-sm">
+                  <span class="material-symbols-outlined text-sm" aria-hidden="true">lock</span>
+                  <span>Restricted Admin Access Only</span>
+                </span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <label class="flex flex-col gap-1.5 p-3 rounded border border-dashed border-royal-blue bg-light-surface-container-low cursor-pointer">
+                  <span class="font-label text-label-sm text-navy-blue"><span class="text-crimson-red">*</span> Aadhaar Front Side (JPG, PNG, PDF)</span>
+                  <input id="aadhaarFront" type="file" accept=".jpg,.jpeg,.png,.pdf" class="text-label-sm">
+                </label>
+                <label class="flex flex-col gap-1.5 p-3 rounded border border-dashed border-royal-blue bg-light-surface-container-low cursor-pointer">
+                  <span class="font-label text-label-sm text-navy-blue"><span class="text-crimson-red">*</span> Aadhaar Back Side (JPG, PNG, PDF)</span>
+                  <input id="aadhaarBack" type="file" accept=".jpg,.jpeg,.png,.pdf" class="text-label-sm">
+                </label>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between pt-2">
+              <button type="button" onclick="goToStep(1)" class="px-5 py-2.5 rounded-full border border-light-outline-variant text-navy-blue font-label text-label-lg hover:bg-light-surface-container-low">Back</button>
+              <button type="button" onclick="goToStep(3)" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-royal-blue text-on-royal-blue font-label text-label-lg hover:bg-navy-blue">
+                <span>Next Step: Cricket &amp; Jersey</span>
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- STEP 3: CRICKET AND JERSEY DETAILS -->
+          <div id="step-3" hidden class="step-panel grid grid-cols-1 md:grid-cols-2 gap-4">
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-lg text-navy-blue"><span class="text-crimson-red">*</span> Player Role</span>
+              <select id="playerRole" required class="rounded border border-light-outline-variant px-3 py-2 text-body-md focus:border-royal-blue">
+                <option value>Select Role</option>
+                <option value="Batsman">Batsman</option>
+                <option value="Bowler">Bowler</option>
+                <option value="Wicket Keeper">Wicket Keeper</option>
+                <option value="All-Rounder">All-Rounder</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-lg text-navy-blue"><span class="text-crimson-red">*</span> Playing Experience</span>
+              <select id="experience" required class="rounded border border-light-outline-variant px-3 py-2 text-body-md focus:border-royal-blue">
+                <option value>Select Experience</option>
+                <option value="1-2 Years">1–2 Years</option>
+                <option value="3-5 Years">3–5 Years</option>
+                <option value="5+ Years">5+ Years</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-lg text-navy-blue">Batting Style</span>
+              <select id="battingStyle" class="rounded border border-light-outline-variant px-3 py-2 text-body-md focus:border-royal-blue">
+                <option value="Right-Hand Bat">Right-Hand Bat</option>
+                <option value="Left-Hand Bat">Left-Hand Bat</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-lg text-navy-blue">Bowling Style</span>
+              <select id="bowlingStyle" class="rounded border border-light-outline-variant px-3 py-2 text-body-md focus:border-royal-blue">
+                <option value="Right-Arm Fast">Right-Arm Fast</option>
+                <option value="Right-Arm Spin">Right-Arm Spin</option>
+                <option value="Left-Arm Fast">Left-Arm Fast</option>
+                <option value="Left-Arm Spin">Left-Arm Spin</option>
+                <option value="None">None</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-lg text-navy-blue">Previous Team</span>
+              <input id="prevTeam" type="text" placeholder="e.g. Village XI" class="rounded border border-light-outline-variant px-3 py-2 text-body-md">
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-lg text-navy-blue">Special Skills (Optional)</span>
+              <input id="specialSkills" type="text" placeholder="e.g. Death Bowling, Slip Catching" class="rounded border border-light-outline-variant px-3 py-2 text-body-md">
+            </label>
+
+            <!-- Jersey Details Highlight Box (matching Poster) -->
+            <div class="md:col-span-2 grid grid-cols-1 md:grid-cols-3 gap-4 p-4 rounded-md bg-golden-yellow/20 border-2 border-crimson-red">
+              <label class="flex flex-col gap-1">
+                <span class="font-label text-label-lg text-navy-blue"><span class="text-crimson-red">*</span> Jersey Name</span>
+                <input id="jerseyName" type="text" required placeholder="e.g. ROHIT, VILAS" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 text-body-md uppercase">
+              </label>
+              <label class="flex flex-col gap-1">
+                <span class="font-label text-label-lg text-navy-blue"><span class="text-crimson-red">*</span> Jersey Number (00–99)</span>
+                <input id="jerseyNumber" type="number" min="0" max="99" required placeholder="e.g. 12, 23, 99" oninput="checkDuplicateJersey(this.value)" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 text-body-md font-mono tabular-nums">
+                <span id="jerseyCheckMsg" class="font-label text-label-sm text-light-on-surface-variant">Taken in squad: #07, #10, #18, #45</span>
+              </label>
+              <label class="flex flex-col gap-1">
+                <span class="font-label text-label-lg text-navy-blue"><span class="text-crimson-red">*</span> Jersey Size</span>
+                <select id="jerseySize" required class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 text-body-md">
+                  <option value>Select Size</option>
+                  <option value="S">S</option>
+                  <option value="M">M</option>
+                  <option value="L">L</option>
+                  <option value="XL">XL</option>
+                  <option value="XXL">XXL</option>
+                  <option value="XXXL">XXXL</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="md:col-span-2 flex items-center justify-between pt-2">
+              <button type="button" onclick="goToStep(2)" class="px-5 py-2.5 rounded-full border border-light-outline-variant text-navy-blue font-label text-label-lg hover:bg-light-surface-container-low">Back</button>
+              <button type="button" onclick="goToStep(4)" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-royal-blue text-on-royal-blue font-label text-label-lg hover:bg-navy-blue">
+                <span>Next Step: Payment (₹401)</span>
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- STEP 4: PAYMENT (EXACT UPLOADED PHONEPE QR CODE) -->
+          <div id="step-4" hidden class="step-panel flex flex-col gap-5">
+            <!-- Payment Method Selector -->
+            <div class="flex flex-col gap-2">
+              <span class="font-label text-label-lg text-navy-blue">Select Payment Mode</span>
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                <label class="flex items-center gap-2 p-2.5 rounded border border-royal-blue bg-light-secondary-container/40 cursor-pointer">
+                  <input type="radio" name="payMode" value="PhonePe" checked class="text-royal-blue">
+                  <span class="font-label text-label-sm text-navy-blue">PhonePe</span>
+                </label>
+                <label class="flex items-center gap-2 p-2.5 rounded border border-light-outline-variant cursor-pointer">
+                  <input type="radio" name="payMode" value="Google Pay" class="text-royal-blue">
+                  <span class="font-label text-label-sm text-navy-blue">Google Pay</span>
+                </label>
+                <label class="flex items-center gap-2 p-2.5 rounded border border-light-outline-variant cursor-pointer">
+                  <input type="radio" name="payMode" value="Paytm / UPI" class="text-royal-blue">
+                  <span class="font-label text-label-sm text-navy-blue">Paytm / UPI</span>
+                </label>
+                <label class="flex items-center gap-2 p-2.5 rounded border border-light-outline-variant cursor-pointer">
+                  <input type="radio" name="payMode" value="Card / NetBanking" class="text-royal-blue">
+                  <span class="font-label text-label-sm text-navy-blue">Card / NetBank</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Official Club PhonePe QR Card -->
+            <div class="rounded-md border-2 border-navy-blue bg-light-surface-container-low p-6 flex flex-col items-center text-center gap-3">
+              <h3 class="font-headline text-headline-md text-navy-blue uppercase tracking-wide">SCAN &amp; PAY USING PHONEPE</h3>
+              <p class="font-title text-title-md text-crimson-red font-bold">Pay ₹401 Registration Fee</p>
+
+              <!-- Exact Uploaded QR Image (never modified or replaced) -->
+              <div class="bg-light-surface-container-lowest p-3 rounded-md border border-light-outline-variant shadow-sm">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDlPx_rhZCxK-tUM7v_mGoTkPLPheHDK5aIXcBNdAYbwvmRJmi436wRRxF6-UxPQ8lbZ0a4NLRcpPyVmHtzLiltToel8WuA3-RSahPfrgP52V-f04LFXNXQPuIuQHd2L1W97hYSBYj7gaybc_LqPAqFIXSrNMgbhlGD9r1ipH5jnHdMiUFrB0Ili8r1awBbHMLVXwvevOXLdDs1o1y7y9zts97JzhsuwgVnkBBDi5-HSzS72AbhqdtLpLR3" alt="Official PhonePe QR Code for PIYUSH SUBHASH CHAVHAN" class="w-56 sm:w-64 h-auto rounded object-contain mx-auto" data-stitch-original-src="ea6c3a9d63a0bd5c===../../uploads/qr-ce218d.jpg">
+              </div>
+
+              <div class="flex flex-col gap-0.5">
+                <span class="font-title text-title-md text-navy-blue">PIYUSH SUBHASH CHAVHAN</span>
+                <span class="font-mono text-mono-md text-light-on-surface-variant">Amount: ₹401 • App: PhonePe</span>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-center gap-3 pt-1">
+                <button type="button" onclick="showQrFeedback(&#39;Official PhonePe QR Code ready to save on your device.&#39;)" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-navy-blue bg-light-surface-container-lowest text-navy-blue font-label text-label-sm hover:bg-light-surface-container">
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">qr_code_2</span>
+                  <span>Download QR</span>
+                </button>
+                <button type="button" onclick="copyPaymentDetails()" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-navy-blue text-on-navy-blue font-label text-label-sm hover:bg-royal-blue">
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">content_copy</span>
+                  <span>Copy Payment Details</span>
+                </button>
+              </div>
+              <p id="qrFeedback" hidden class="font-label text-label-sm text-success-green"></p>
+            </div>
+
+            <!-- I HAVE COMPLETED PAYMENT Trigger -->
+            <div class="flex flex-col gap-3">
+              <button id="completedPayBtn" type="button" onclick="revealUtrSection()" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-success-green text-on-success-green font-label text-label-lg shadow-sm hover:opacity-95">
+                <span class="material-symbols-outlined text-xl" aria-hidden="true">check_circle</span>
+                <span>I HAVE COMPLETED PAYMENT</span>
+              </button>
+
+              <!-- UTR & Screenshot Verification Form -->
+              <div id="utrVerificationBox" hidden class="p-4 rounded-md border border-royal-blue bg-light-surface-container-lowest flex flex-col gap-4">
+                <div class="flex items-center justify-between">
+                  <span class="font-title text-title-md text-navy-blue">Submit Payment Verification</span>
+                  <span class="px-2.5 py-0.5 rounded-full bg-warning-amber text-on-warning-amber font-label text-label-sm">PENDING VERIFICATION</span>
+                </div>
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-lg text-navy-blue"><span class="text-crimson-red">*</span> UTR / Transaction ID</span>
+                  <input id="utrNumber" type="text" placeholder="Enter 12-digit PhonePe / UPI UTR Number" class="rounded border border-light-outline-variant px-3 py-2 font-mono text-mono-md">
+                </label>
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-lg text-navy-blue"><span class="text-crimson-red">*</span> Upload Payment Screenshot</span>
+                  <input id="paymentScreenshot" type="file" accept=".jpg,.jpeg,.png" class="text-label-sm">
+                </label>
+                <button type="button" onclick="submitRegistration()" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-royal-blue text-on-royal-blue font-label text-label-lg hover:bg-navy-blue">
+                  <span>Submit UTR &amp; Generate Registration ID</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Registration Submitted Receipt Card -->
+            <div id="receiptCard" hidden class="p-5 rounded-md border-2 border-success-green bg-light-surface-container-low flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <span class="font-title text-title-lg text-navy-blue">Registration Submitted!</span>
+                <span class="px-3 py-1 rounded-full bg-warning-amber text-on-warning-amber font-label text-label-sm">PENDING VERIFICATION</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                Your payment will be confirmed once verified by our authorised admin. WhatsApp &amp; SMS confirmation will be sent automatically upon approval.
+              </p>
+              <div class="grid grid-cols-2 gap-2 p-3 rounded bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md">
+                <span class="text-light-on-surface-variant">Registration ID:</span>
+                <span id="receiptRegId" class="font-bold text-navy-blue tabular-nums">MMCC-2026-109</span>
+                <span class="text-light-on-surface-variant">UTR Number:</span>
+                <span id="receiptUtr" class="font-bold text-royal-blue tabular-nums">435812904412</span>
+                <span class="text-light-on-surface-variant">Amount:</span>
+                <span class="font-bold text-crimson-red tabular-nums">₹401</span>
+              </div>
+              <div class="flex flex-wrap gap-3 pt-1">
+                <a href="../admin-dashboard/AdminDashboard.html" class="px-4 py-2 rounded-full bg-navy-blue text-on-navy-blue font-label text-label-sm">Verify in Admin Dashboard</a>
+                <a href="../player-gallery-profile/PlayerGalleryAndProfile.html" class="px-4 py-2 rounded-full border border-navy-blue text-navy-blue font-label text-label-sm">View Player Gallery</a>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between pt-2">
+              <button type="button" onclick="goToStep(3)" class="px-5 py-2.5 rounded-full border border-light-outline-variant text-navy-blue font-label text-label-lg hover:bg-light-surface-container-low">Back</button>
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <!-- Right Sidebar: Fee Summary & Quick QR Preview -->
+      <aside class="lg:col-span-3 flex flex-col gap-6">
+        <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-5 shadow-sm text-center flex flex-col items-center gap-2">
+          <span class="font-title text-title-md text-navy-blue">₹ Registration Fee</span>
+          <span class="font-display text-display-lg text-crimson-red tabular-nums">₹401</span>
+          <span class="px-4 py-1 rounded bg-golden-yellow text-on-golden-yellow font-label text-label-lg font-bold">Per Player Only</span>
+        </div>
+
+        <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-sm overflow-hidden">
+          <header class="bg-navy-blue text-on-navy-blue px-4 py-3 flex items-center gap-2">
+            <span class="material-symbols-outlined text-golden-yellow" aria-hidden="true">qr_code_scanner</span>
+            <h3 class="font-title text-title-md">Payment Details</h3>
+          </header>
+          <div class="p-4 flex flex-col items-center gap-3 text-center">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDlPx_rhZCxK-tUM7v_mGoTkPLPheHDK5aIXcBNdAYbwvmRJmi436wRRxF6-UxPQ8lbZ0a4NLRcpPyVmHtzLiltToel8WuA3-RSahPfrgP52V-f04LFXNXQPuIuQHd2L1W97hYSBYj7gaybc_LqPAqFIXSrNMgbhlGD9r1ipH5jnHdMiUFrB0Ili8r1awBbHMLVXwvevOXLdDs1o1y7y9zts97JzhsuwgVnkBBDi5-HSzS72AbhqdtLpLR3" alt="PhonePe QR Preview" class="w-32 h-auto rounded border border-light-outline-variant" data-stitch-original-src="ea6c3a9d63a0bd5c===../../uploads/qr-ce218d.jpg">
+            <div class="font-body text-body-md">
+              <p class="font-bold text-navy-blue">PIYUSH SUBHASH CHAVHAN</p>
+              <p class="text-light-on-surface-variant">PhonePe • ₹401</p>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-navy-blue text-on-navy-blue border-t border-light-primary-container">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-6 flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <span class="font-headline text-title-md text-golden-yellow">Moti Mata Cricket Club</span>
+          <span class="text-light-on-primary-container">|</span>
+          <span class="font-body text-body-md text-light-on-primary-container">Sports • Spirit • Success</span>
+        </div>
+        <a href="https://wa.me/919579326524" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-golden-yellow text-on-golden-yellow font-label text-label-sm font-bold tabular-nums">
+          <span class="material-symbols-outlined text-sm" aria-hidden="true">call</span>
+          <span>Contact: +91 9579326524</span>
+        </a>
+      </div>
+    </footer>
+  </div>
+
+  <script data-stitch-original-script="13ed4d0692ea5406===../../images/player_rohit.jpg">
+    var stepTitles = {
+      1: 'Step 1: Personal Details',
+      2: 'Step 2: Player Photo & Identity',
+      3: 'Step 3: Cricket & Jersey Details',
+      4: 'Step 4: Payment (₹401 PhonePe)'
+    };
+
+    function goToStep(step) {
+      document.getElementById('formAlert').hidden = true;
+      document.querySelectorAll('.step-panel').forEach(function (el) {
+        el.hidden = el.id !== 'step-' + step;
+      });
+      document.getElementById('stepHeaderTitle').textContent = stepTitles[step];
+      document.getElementById('stepCounter').textContent = step + ' / 4';
+      document.querySelectorAll('.step-pill').forEach(function (pill) {
+        var s = Number(pill.getAttribute('data-step-nav'));
+        if (s === step) {
+          pill.className = 'step-pill inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-royal-blue text-on-royal-blue font-label text-label-lg';
+        } else {
+          pill.className = 'step-pill inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-light-surface-container text-navy-blue font-label text-label-lg';
+        }
+      });
+    }
+
+    document.querySelectorAll('.step-pill').forEach(function (pill) {
+      pill.addEventListener('click', function () {
+        goToStep(Number(pill.getAttribute('data-step-nav')));
+      });
+    });
+
+    function previewPhoto(input, previewId, removeBtnId) {
+      if (input.files && input.files[0]) {
+        var reader = new FileReader();
+        reader.onload = function (e) {
+          document.getElementById(previewId).src = e.target.result;
+          if (removeBtnId) document.getElementById(removeBtnId).hidden = false;
+        };
+        reader.readAsDataURL(input.files[0]);
+      }
+    }
+
+    function clearPhoto(inputId, previewId, removeBtnId) {
+      document.getElementById(inputId).value = '';
+      document.getElementById(previewId).src = 'https://lh3.googleusercontent.com/aida/ALJJyrCmsf-zywStXL42jbtQYQGJcR5mIbH9l6wUR3_c7xHxWWSY0XamzWtKKgdATbB5EWiMD-kY196IMwMaxbtSycM6wugyWP74lW2QdZF8UI3EZCF9y8EuyVPbQGgC_k2S5yiYtq4DgtW7qmg6pAdxGXNhUvXtLBP_cnDDOBg8ltkg_bcXUE-0lApp4DgjnxBh5m0_bs8-Nd93_PNsbHt3RoeVoua-eKqpw3MVwTtCdJXmZ1b_Vxy-';
+      document.getElementById(removeBtnId).hidden = true;
+    }
+
+    function checkDuplicateJersey(val) {
+      var taken = ['7', '07', '10', '18', '45'];
+      var msg = document.getElementById('jerseyCheckMsg');
+      if (taken.indexOf(String(val).trim()) !== -1) {
+        msg.textContent = 'Jersey #' + val + ' is already assigned. Admin approval required for exception.';
+        msg.className = 'font-label text-label-sm text-crimson-red';
+      } else {
+        msg.textContent = 'Jersey number available!';
+        msg.className = 'font-label text-label-sm text-success-green';
+      }
+    }
+
+    function showQrFeedback(text) {
+      var el = document.getElementById('qrFeedback');
+      el.textContent = text;
+      el.hidden = false;
+    }
+
+    function copyPaymentDetails() {
+      var details = 'Moti Mata Cricket Club | Pay ₹401 | PhonePe Name: PIYUSH SUBHASH CHAVHAN';
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(details).catch(function () {});
+      }
+      showQrFeedback('Copied: PIYUSH SUBHASH CHAVHAN • ₹401 (PhonePe)');
+    }
+
+    function revealUtrSection() {
+      document.getElementById('utrVerificationBox').hidden = false;
+    }
+
+    function submitRegistration() {
+      var utr = document.getElementById('utrNumber').value.trim();
+      if (!utr) {
+        document.getElementById('formAlertText').textContent = 'Please enter your PhonePe UTR / Transaction ID before submitting.';
+        document.getElementById('formAlert').hidden = false;
+        return;
+      }
+      document.getElementById('formAlert').hidden = true;
+      var regId = 'MMCC-2026-' + Math.floor(100 + Math.random() * 900);
+      document.getElementById('receiptRegId').textContent = regId;
+      document.getElementById('receiptUtr').textContent = utr;
+      document.getElementById('receiptCard').hidden = false;
+      try {
+        localStorage.setItem('mmcc_last_reg', JSON.stringify({
+          regId: regId,
+          name: document.getElementById('fullName').value || 'New Player',
+          role: document.getElementById('playerRole').value || 'All-Rounder',
+          utr: utr,
+          status: 'PENDING VERIFICATION'
+        }));
+      } catch (e) {}
+    }
+
+    document.getElementById('mobileMenuBtn').addEventListener('click', function () {
+      var menu = document.getElementById('mobileMenu');
+      menu.hidden = !menu.hidden;
+    });
+  </script>
+
+
+</body></html>

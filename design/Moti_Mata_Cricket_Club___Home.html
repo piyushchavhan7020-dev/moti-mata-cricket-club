@@ -1,0 +1,659 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moti Mata Cricket Club — Together We Play, Together We Win</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7800b1fc87960166===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy-blue': '#0A1E4D',
+        'on-navy-blue': '#FFFFFF',
+        'royal-blue': '#1D4ED8',
+        'on-royal-blue': '#FFFFFF',
+        'golden-yellow': '#FACC15',
+        'on-golden-yellow': '#0A1E4D',
+        'crimson-red': '#DC2626',
+        'on-crimson-red': '#FFFFFF',
+        'success-green': '#15803D',
+        'on-success-green': '#FFFFFF',
+        'warning-amber': '#B45309',
+        'on-warning-amber': '#FFFFFF',
+        'light-primary': '#0A1E4D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#162D66',
+        'light-on-primary-container': '#DBE1FF',
+        'light-secondary': '#1D4ED8',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DBE1FF',
+        'light-on-secondary-container': '#001551',
+        'light-tertiary': '#93000B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDAD6',
+        'light-on-tertiary-container': '#410002',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF8FD',
+        'light-on-background': '#1B1B1F',
+        'light-surface': '#FBF8FD',
+        'light-surface-dim': '#DBD9DE',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F7',
+        'light-surface-container': '#EFEDF2',
+        'light-surface-container-high': '#E9E7EC',
+        'light-surface-container-highest': '#E4E2E6',
+        'light-on-surface': '#1B1B1F',
+        'light-surface-variant': '#E2E2EC',
+        'light-on-surface-variant': '#45464F',
+        'light-outline': '#757680',
+        'light-outline-variant': '#C5C6D0',
+        'light-inverse-surface': '#303034',
+        'light-inverse-on-surface': '#F2F0F5',
+        'light-inverse-primary': '#B4C5FD',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Oswald"', 'sans-serif'],
+        'headline': ['"Oswald"', 'sans-serif'],
+        'title': ['"Lexend"', 'sans-serif'],
+        'body': ['"Lexend"', 'sans-serif'],
+        'label': ['"Lexend"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Club Header -->
+    <header class="sticky top-0 z-40 bg-navy-blue text-on-navy-blue border-b border-light-primary-container shadow-md">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-3 flex items-center justify-between gap-4">
+        <a href="MotiMataHome.html" class="flex items-center gap-2.5 min-w-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOjHvGigCzMFjvxc8Ebdigrsi6LTg36UsVC4ROLv9mADGJ71z7X_JPZh-aChm_2Cs6y035aJ99Njz6VfsGwSKHrk8RE-VLFQ91mneXVz6DFezhouO9KW9W59YdoJwN1pv2SRIwNmiqR5_PdLFUYdTK7qI_y2xJ2dVkYpnTMNY2z9uifInAgDlnJcwHKBgWVy_YfQv7lM98uxkSJaOwBbiABMI1EoJnwWhFxyNsZ7wGUDt9aQ" alt="Moti Mata Cricket Club Emblem" class="w-10 h-10 sm:w-12 sm:h-12 rounded-full object-cover border-2 border-golden-yellow bg-light-surface-container-lowest shrink-0" data-stitch-original-src="a2e2dc04956b13af===../../images/club_logo.jpg">
+          <div class="flex flex-col min-w-0">
+            <span class="font-display text-title-md sm:text-headline-md text-golden-yellow tracking-wide uppercase leading-none">MOTI MATA CRICKET CLUB</span>
+            <span class="font-label text-label-sm text-light-on-primary-container tracking-wider uppercase mt-1">Together We Play, Together We Win</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-2" aria-label="Main Navigation">
+          <a href="MotiMataHome.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-golden-yellow text-on-golden-yellow font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">home</span>
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="#tournament" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-on-navy-blue hover:bg-light-primary-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">emoji_events</span>
+            <span data-design-text-token="label-lg">Tournament</span>
+          </a>
+          <a href="../player-registration/PlayerRegistration.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-on-navy-blue hover:bg-light-primary-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">how_to_reg</span>
+            <span data-design-text-token="label-lg">Register</span>
+          </a>
+          <a href="../player-gallery-profile/PlayerGalleryAndProfile.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-on-navy-blue hover:bg-light-primary-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">groups</span>
+            <span data-design-text-token="label-lg">Player Gallery</span>
+          </a>
+          <a href="../admin-dashboard/AdminDashboard.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-golden-yellow text-golden-yellow hover:bg-golden-yellow hover:text-on-golden-yellow font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">admin_panel_settings</span>
+            <span data-design-text-token="label-lg">Admin Login</span>
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-primary-container text-on-navy-blue">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobileMenu" hidden class="lg:hidden bg-light-primary-container border-t border-navy-blue px-gutter-md py-4 flex flex-col gap-2">
+        <a href="MotiMataHome.html" class="px-4 py-2.5 rounded-full bg-golden-yellow text-on-golden-yellow font-label text-label-lg">Home</a>
+        <a href="#tournament" class="px-4 py-2.5 rounded-full text-on-navy-blue hover:bg-navy-blue font-label text-label-lg">Tournament &amp; Schedule</a>
+        <a href="../player-registration/PlayerRegistration.html" class="px-4 py-2.5 rounded-full text-on-navy-blue hover:bg-navy-blue font-label text-label-lg">Player Registration (₹401)</a>
+        <a href="../player-gallery-profile/PlayerGalleryAndProfile.html" class="px-4 py-2.5 rounded-full text-on-navy-blue hover:bg-navy-blue font-label text-label-lg">Player Gallery</a>
+        <a href="../admin-dashboard/AdminDashboard.html" class="px-4 py-2.5 rounded-full text-golden-yellow hover:bg-navy-blue font-label text-label-lg">Admin Login</a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Stadium Hero Welcome Banner -->
+      <section class="relative bg-navy-blue text-on-navy-blue overflow-hidden">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCdpiRB26uEDKg9dHrcqpaqiYleoDLlW3AU3AnQ-Wc-jHDaytVsd93TzuFhkQLaejaRQs5suKyojHEVWfqLyhclvjcidGajgFBeqFeTTWEss7XP4_j3uRLJcmE-64FvLtwDzgVCflQmmprg4Y8xxQ8p2KWhUjLSa-PK3fULkJs9ScVZGHQjfEZXIcJWL8XtxUQ4mak2ZSl8TwoJrL16WN0aKZq-uowpNmcwY4_n3CtW8hJ--6-o3w" alt="Moti Mata Cricket Club Stadium under floodlights" class="absolute inset-0 w-full h-full object-cover opacity-35" data-stitch-original-src="c8a389639f1258a3===../../images/stadium_hero.jpg">
+        <div class="relative max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-8 flex flex-col gap-4">
+            <span class="inline-flex items-center gap-2 self-start px-3.5 py-1 rounded-full bg-crimson-red text-on-crimson-red font-label text-label-sm uppercase tracking-wider">
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">campaign</span>
+              <span data-design-text-token="label-sm">Season 2026 Registrations Open</span>
+            </span>
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-golden-yellow uppercase text-balance">
+              MOTI MATA CRICKET CLUB
+            </h1>
+            <p class="font-headline text-headline-md text-on-navy-blue text-pretty max-w-2xl" data-design-text-token="headline-md">
+              &#34;TOGETHER WE PLAY, TOGETHER WE WIN&#34; — Official Premier Cricket Tournament, Player Portal &amp; Live Match Hub.
+            </p>
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="../player-registration/PlayerRegistration.html" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-golden-yellow text-on-golden-yellow font-label text-label-lg shadow-md hover:opacity-95 transition-opacity duration-state-change">
+                <span class="material-symbols-outlined text-xl" aria-hidden="true">app_registration</span>
+                <span data-design-text-token="label-lg">Register Player — ₹401</span>
+              </a>
+              <a href="#schedule" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-royal-blue text-on-royal-blue font-label text-label-lg shadow-md hover:bg-light-primary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-xl" aria-hidden="true">calendar_month</span>
+                <span data-design-text-token="label-lg">View Match Schedule</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Highlighted Fee & Quick Stats Card -->
+          <div class="lg:col-span-4 bg-light-surface-container-lowest text-light-on-surface rounded-md border-2 border-golden-yellow p-6 shadow-lg flex flex-col gap-4">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-3">
+              <span class="font-title text-title-md text-navy-blue" data-design-text-token="title-md">Tournament Entry</span>
+              <span class="px-3 py-1 rounded-full bg-success-green text-on-success-green font-label text-label-sm" data-design-text-token="label-sm">OPEN</span>
+            </div>
+            <div class="flex items-baseline gap-2">
+              <span class="font-display text-display-lg text-crimson-red tabular-nums" data-design-text-token="display-lg">₹401</span>
+              <span class="font-label text-label-lg text-navy-blue bg-golden-yellow px-2.5 py-0.5 rounded" data-design-text-token="label-lg">Per Player Only</span>
+            </div>
+            <ul class="flex flex-col gap-2 font-body text-body-md text-light-on-surface-variant">
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-royal-blue text-lg" aria-hidden="true">check_circle</span>
+                <span>Official Club Jersey &amp; Custom Number</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-royal-blue text-lg" aria-hidden="true">check_circle</span>
+                <span>Digital Player ID Card &amp; QR Verification</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-royal-blue text-lg" aria-hidden="true">check_circle</span>
+                <span>Instant WhatsApp &amp; SMS Confirmation</span>
+              </li>
+            </ul>
+            <a href="../player-registration/PlayerRegistration.html" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-royal-blue text-on-royal-blue font-label text-label-lg hover:bg-navy-blue transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Start 4-Step Registration</span>
+              <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Club & Announcements -->
+      <section id="about" class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <div class="lg:col-span-7 bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col gap-4">
+          <div class="flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-royal-blue text-2xl" aria-hidden="true">sports_cricket</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-navy-blue uppercase" data-design-text-token="headline-lg">About Moti Mata Cricket Club</h2>
+          </div>
+          <p class="font-body text-body-lg text-light-on-surface text-pretty" data-design-text-token="body-lg">
+            Founded on the values of <strong>Sports • Spirit • Success</strong>, Moti Mata Cricket Club unites talented cricketers from villages and towns across the region into a competitive, disciplined, and welcoming tournament league.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+            <div class="p-4 rounded bg-light-surface-container-low border border-light-outline-variant">
+              <span class="font-headline text-headline-md text-royal-blue tabular-nums" data-design-text-token="headline-md">128+</span>
+              <p class="font-label text-label-sm text-light-on-surface-variant mt-1">Registered Players</p>
+            </div>
+            <div class="p-4 rounded bg-light-surface-container-low border border-light-outline-variant">
+              <span class="font-headline text-headline-md text-navy-blue tabular-nums" data-design-text-token="headline-md">10 Teams</span>
+              <p class="font-label text-label-sm text-light-on-surface-variant mt-1">Premier League Squads</p>
+            </div>
+            <div class="p-4 rounded bg-light-surface-container-low border border-light-outline-variant">
+              <span class="font-headline text-headline-md text-crimson-red tabular-nums" data-design-text-token="headline-md">₹51,000</span>
+              <p class="font-label text-label-sm text-light-on-surface-variant mt-1">Championship Prize Pool</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tournament Announcements -->
+        <div id="tournament" class="lg:col-span-5 bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-sm overflow-hidden flex flex-col">
+          <header class="bg-navy-blue text-on-navy-blue px-5 py-3.5 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-golden-yellow" aria-hidden="true">notifications_active</span>
+              <h3 class="font-title text-title-md" data-design-text-token="title-md">Tournament Updates</h3>
+            </div>
+            <span class="px-2.5 py-0.5 rounded-full bg-golden-yellow text-on-golden-yellow font-label text-label-sm">LIVE</span>
+          </header>
+          <div class="p-5 flex flex-col gap-3">
+            <div class="p-3.5 rounded bg-light-surface-container-low border border-light-outline-variant">
+              <span class="font-label text-label-sm text-light-tertiary uppercase">Registration Deadline</span>
+              <p class="font-title text-title-md text-navy-blue mt-0.5">Last Date: 10 January 2027</p>
+              <p class="font-body text-body-md text-light-on-surface-variant text-balance">Complete ₹401 PhonePe payment &amp; submit UTR for jersey allotment.</p>
+            </div>
+            <div class="p-3.5 rounded bg-light-surface-container-low border border-light-outline-variant">
+              <span class="font-label text-label-sm text-royal-blue uppercase">Opening Ceremony</span>
+              <p class="font-title text-title-md text-navy-blue mt-0.5">Moti Mata Ground • 15 Jan 2027</p>
+              <p class="font-body text-body-md text-light-on-surface-variant text-balance">All players must carry their Digital Player ID Card for ground entry.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Match Schedule, Points Table & Top Performers -->
+      <section id="schedule" class="bg-light-surface-container-low border-y border-light-outline-variant py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-6">
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-navy-blue uppercase" data-design-text-token="headline-lg">Tournament Center</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant">Upcoming fixtures, live points table, match results, and season top performers.</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Tournament Sections">
+              <button type="button" data-tab="fixtures" class="tourney-tab px-4 py-2 rounded-full bg-navy-blue text-on-navy-blue font-label text-label-lg transition-colors duration-state-change">Match Schedule</button>
+              <button type="button" data-tab="points" class="tourney-tab px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-navy-blue font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">Points Table</button>
+              <button type="button" data-tab="leaders" class="tourney-tab px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-navy-blue font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">Top Performers</button>
+            </div>
+          </div>
+
+          <!-- Panel 1: Match Schedule & Results -->
+          <div id="tab-fixtures" class="tourney-panel grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-sm overflow-hidden">
+              <header class="bg-navy-blue text-on-navy-blue px-5 py-3 flex items-center justify-between">
+                <h3 class="font-title text-title-md">Upcoming Matches</h3>
+                <span class="font-label text-label-sm text-golden-yellow">T20 Format</span>
+              </header>
+              <div class="divide-y divide-light-outline-variant">
+                <div class="p-4 flex items-center justify-between gap-4">
+                  <div>
+                    <span class="font-label text-label-sm text-royal-blue">Match 01 • 15 Jan, 09:00 AM</span>
+                    <p class="font-title text-title-md text-navy-blue">Morgaon Warriors vs. Morgaon Lions</p>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-balance">Moti Mata Main Stadium Pitch A</p>
+                  </div>
+                  <span class="px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">UPCOMING</span>
+                </div>
+                <div class="p-4 flex items-center justify-between gap-4">
+                  <div>
+                    <span class="font-label text-label-sm text-royal-blue">Match 02 • 15 Jan, 02:00 PM</span>
+                    <p class="font-title text-title-md text-navy-blue">Morgaon Star vs. Morgaon Titan</p>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-balance">Moti Mata Main Stadium Pitch A</p>
+                  </div>
+                  <span class="px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">UPCOMING</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-sm overflow-hidden">
+              <header class="bg-royal-blue text-on-royal-blue px-5 py-3 flex items-center justify-between">
+                <h3 class="font-title text-title-md">Recent Match Results</h3>
+                <span class="font-label text-label-sm text-on-royal-blue">Verified Scores</span>
+              </header>
+              <div class="divide-y divide-light-outline-variant">
+                <div class="p-4 flex flex-col gap-1">
+                  <div class="flex items-center justify-between">
+                    <span class="font-label text-label-sm text-success-green">Practice Match • Final</span>
+                    <span class="px-2.5 py-0.5 rounded-full bg-golden-yellow text-on-golden-yellow font-label text-label-sm">MOM: Rohit Patel (68*)</span>
+                  </div>
+                  <p class="font-title text-title-md text-navy-blue">Morgaon Warriors (164/4) beat Morgaon King (148/8)</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Morgaon Warriors won by 16 runs</p>
+                </div>
+                <div class="p-4 flex flex-col gap-1">
+                  <div class="flex items-center justify-between">
+                    <span class="font-label text-label-sm text-success-green">Qualifier Warmup</span>
+                    <span class="px-2.5 py-0.5 rounded-full bg-golden-yellow text-on-golden-yellow font-label text-label-sm">MOM: Vikram Jadeja (4/19)</span>
+                  </div>
+                  <p class="font-title text-title-md text-navy-blue">Morgaon Lions (139/3) beat Morgaon Indians (135/9)</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Morgaon Lions won by 7 wickets</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 2: Points Table -->
+          <div id="tab-points" hidden class="tourney-panel w-full overflow-x-auto rounded-md border border-light-outline-variant bg-light-surface-container-lowest shadow-sm">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-navy-blue text-on-navy-blue">
+                <tr>
+                  <th class="px-4 py-3 font-label text-label-sm uppercase">Pos</th>
+                  <th class="px-4 py-3 font-label text-label-sm uppercase">Team</th>
+                  <th class="px-4 py-3 font-label text-label-sm uppercase text-right">M</th>
+                  <th class="px-4 py-3 font-label text-label-sm uppercase text-right">W</th>
+                  <th class="px-4 py-3 font-label text-label-sm uppercase text-right">L</th>
+                  <th class="px-4 py-3 font-label text-label-sm uppercase text-right">NRR</th>
+                  <th class="px-4 py-3 font-label text-label-sm uppercase text-right">Pts</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant">
+                <tr class="hover:bg-light-surface-container-low">
+                  <td class="px-4 py-3 font-mono text-mono-md font-bold text-navy-blue tabular-nums">1</td>
+                  <td class="px-4 py-3 font-title text-title-md text-navy-blue">Morgaon Warriors</td>
+                  <td class="px-4 py-3 text-right tabular-nums">4</td>
+                  <td class="px-4 py-3 text-right tabular-nums">4</td>
+                  <td class="px-4 py-3 text-right tabular-nums">0</td>
+                  <td class="px-4 py-3 text-right font-mono text-mono-md text-success-green tabular-nums">+1.420</td>
+                  <td class="px-4 py-3 text-right font-mono text-mono-md font-bold text-royal-blue tabular-nums">8</td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low">
+                  <td class="px-4 py-3 font-mono text-mono-md font-bold text-navy-blue tabular-nums">2</td>
+                  <td class="px-4 py-3 font-title text-title-md text-navy-blue">Morgaon Lions</td>
+                  <td class="px-4 py-3 text-right tabular-nums">4</td>
+                  <td class="px-4 py-3 text-right tabular-nums">3</td>
+                  <td class="px-4 py-3 text-right tabular-nums">1</td>
+                  <td class="px-4 py-3 text-right font-mono text-mono-md text-success-green tabular-nums">+0.885</td>
+                  <td class="px-4 py-3 text-right font-mono text-mono-md font-bold text-royal-blue tabular-nums">6</td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low">
+                  <td class="px-4 py-3 font-mono text-mono-md font-bold text-navy-blue tabular-nums">3</td>
+                  <td class="px-4 py-3 font-title text-title-md text-navy-blue">Morgaon Star</td>
+                  <td class="px-4 py-3 text-right tabular-nums">4</td>
+                  <td class="px-4 py-3 text-right tabular-nums">2</td>
+                  <td class="px-4 py-3 text-right tabular-nums">2</td>
+                  <td class="px-4 py-3 text-right font-mono text-mono-md text-light-on-surface-variant tabular-nums">+0.110</td>
+                  <td class="px-4 py-3 text-right font-mono text-mono-md font-bold text-royal-blue tabular-nums">4</td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low">
+                  <td class="px-4 py-3 font-mono text-mono-md font-bold text-navy-blue tabular-nums">4</td>
+                  <td class="px-4 py-3 font-title text-title-md text-navy-blue">Morgaon Titan</td>
+                  <td class="px-4 py-3 text-right tabular-nums">4</td>
+                  <td class="px-4 py-3 text-right tabular-nums">1</td>
+                  <td class="px-4 py-3 text-right tabular-nums">3</td>
+                  <td class="px-4 py-3 text-right font-mono text-mono-md text-crimson-red tabular-nums">-0.640</td>
+                  <td class="px-4 py-3 text-right font-mono text-mono-md font-bold text-royal-blue tabular-nums">2</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Panel 3: Top Performers -->
+          <div id="tab-leaders" hidden class="tourney-panel grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-5 shadow-sm flex items-center gap-4">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCmsf-zywStXL42jbtQYQGJcR5mIbH9l6wUR3_c7xHxWWSY0XamzWtKKgdATbB5EWiMD-kY196IMwMaxbtSycM6wugyWP74lW2QdZF8UI3EZCF9y8EuyVPbQGgC_k2S5yiYtq4DgtW7qmg6pAdxGXNhUvXtLBP_cnDDOBg8ltkg_bcXUE-0lApp4DgjnxBh5m0_bs8-Nd93_PNsbHt3RoeVoua-eKqpw3MVwTtCdJXmZ1b_Vxy-" alt="Rohit Patel" class="w-16 h-16 rounded-full object-cover border-2 border-golden-yellow" data-stitch-original-src="13ed4d0692ea5406===../../images/player_rohit.jpg">
+              <div>
+                <span class="px-2.5 py-0.5 rounded-full bg-golden-yellow text-on-golden-yellow font-label text-label-sm">TOP BATSMAN</span>
+                <h3 class="font-title text-title-lg text-navy-blue mt-1">Rohit Patel</h3>
+                <p class="font-mono text-mono-md text-royal-blue tabular-nums">248 Runs • SR 146.7</p>
+              </div>
+            </div>
+            <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-5 shadow-sm flex items-center gap-4">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBy5UQqyg_R85yVvSro50XZnUTA2slH4ksF7MJe_LAsA_1qf1EFi8bVCd3AKqjJ7q8MJKIMpaNqWpB1SLA8l6YWAdOqxxwpEqGVzumA1MTdvk0PmUYZsyt5PQydAvyBMjSBbVvva5gJ2MXIJMVksoxc3d6tz-2yxCYnCVXGnhgqeOQx_YKvXF29JkJGFCsNyMu7kGULhO6PHhjkoLq_-MSjzGyOcDAow3NiYvYEVLGCx5O36ikql1Bk" alt="Vikram Jadeja" class="w-16 h-16 rounded-full object-cover border-2 border-royal-blue" data-stitch-original-src="8708e6ca950097a4===../../images/player_vikram.jpg">
+              <div>
+                <span class="px-2.5 py-0.5 rounded-full bg-royal-blue text-on-royal-blue font-label text-label-sm">TOP BOWLER</span>
+                <h3 class="font-title text-title-lg text-navy-blue mt-1">Vikram Jadeja</h3>
+                <p class="font-mono text-mono-md text-royal-blue tabular-nums">11 Wickets • Econ 5.8</p>
+              </div>
+            </div>
+            <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-5 shadow-sm flex items-center gap-4">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAe2sVlRWBLIFmRpAN1KN2yaJ8tzc0J5O__z8Ur074qJcRWzyn6HCgS4h49LZDkWtBD0NqaVWlWSGcpnoHVJWMepSCwyp4OWWCo_IW9MXryIE8nRdhSR0Ll9FztRXHn8uUiNMcDjjIop986ADkCx67cjzlYVRObD6JHlKZnhnilsrTr3EgWdoMYrxe7Uti58Rk-9Erl3eu-qEcvANd_tGnLc6lIEAea6wk-i85fo0dviHHiAxslXg" alt="Arjun Rathod" class="w-16 h-16 rounded-full object-cover border-2 border-crimson-red" data-stitch-original-src="376dbb9463c5141c===../../images/player_arjun.jpg">
+              <div>
+                <span class="px-2.5 py-0.5 rounded-full bg-navy-blue text-golden-yellow font-label text-label-sm">MVP / ALL-ROUNDER</span>
+                <h3 class="font-title text-title-lg text-navy-blue mt-1">Arjun Rathod</h3>
+                <p class="font-mono text-mono-md text-royal-blue tabular-nums">162 Runs • 7 Wickets</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Official Tournament Teams & Owners (10 Squads) -->
+      <section id="teams" class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section flex flex-col gap-6">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-navy-blue uppercase" data-design-text-token="headline-lg">Official Tournament Teams &amp; Owners</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">All 10 registered Morgaon franchise squads competing in the Moti Mata Cricket Club Championship.</p>
+          </div>
+          <span class="px-4 py-1.5 rounded-full bg-navy-blue text-golden-yellow font-label text-label-lg">10 Franchise Squads</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+          <article class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-4 shadow-sm flex flex-col gap-1.5">
+            <span class="font-mono text-label-sm text-royal-blue font-bold tabular-nums">TEAM 01</span>
+            <h3 class="font-title text-title-md text-navy-blue">Morgaon Warriors</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Owner: <strong class="text-navy-blue">Kishor Rathod</strong></p>
+          </article>
+          <article class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-4 shadow-sm flex flex-col gap-1.5">
+            <span class="font-mono text-label-sm text-royal-blue font-bold tabular-nums">TEAM 02</span>
+            <h3 class="font-title text-title-md text-navy-blue">Morgaon Lions</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Owner: <strong class="text-navy-blue">Subhash Chavhan</strong></p>
+          </article>
+          <article class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-4 shadow-sm flex flex-col gap-1.5">
+            <span class="font-mono text-label-sm text-royal-blue font-bold tabular-nums">TEAM 03</span>
+            <h3 class="font-title text-title-md text-navy-blue">Morgaon Star</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Owner: <strong class="text-navy-blue">Bhavesh Rathod</strong></p>
+          </article>
+          <article class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-4 shadow-sm flex flex-col gap-1.5">
+            <span class="font-mono text-label-sm text-royal-blue font-bold tabular-nums">TEAM 04</span>
+            <h3 class="font-title text-title-md text-navy-blue">Morgaon Titan</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Owner: <strong class="text-navy-blue">Aravind Chavhan</strong></p>
+          </article>
+          <article class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-4 shadow-sm flex flex-col gap-1.5">
+            <span class="font-mono text-label-sm text-royal-blue font-bold tabular-nums">TEAM 05</span>
+            <h3 class="font-title text-title-md text-navy-blue">Morgaon Friends 11</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Owner: <strong class="text-navy-blue">Vijay Chavhan</strong></p>
+          </article>
+          <article class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-4 shadow-sm flex flex-col gap-1.5">
+            <span class="font-mono text-label-sm text-royal-blue font-bold tabular-nums">TEAM 06</span>
+            <h3 class="font-title text-title-md text-navy-blue">Morgaon Eleven</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Owner: <strong class="text-navy-blue">Gabbar Chavhan</strong></p>
+          </article>
+          <article class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-4 shadow-sm flex flex-col gap-1.5">
+            <span class="font-mono text-label-sm text-royal-blue font-bold tabular-nums">TEAM 07</span>
+            <h3 class="font-title text-title-md text-navy-blue">Morgaon Shuravir</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Owner: <strong class="text-navy-blue">Manoj Chavhan</strong></p>
+          </article>
+          <article class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-4 shadow-sm flex flex-col gap-1.5">
+            <span class="font-mono text-label-sm text-royal-blue font-bold tabular-nums">TEAM 08</span>
+            <h3 class="font-title text-title-md text-navy-blue">Morgaon Yodhdha</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Owner: <strong class="text-navy-blue">Sunil Rathod</strong></p>
+          </article>
+          <article class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-4 shadow-sm flex flex-col gap-1.5">
+            <span class="font-mono text-label-sm text-royal-blue font-bold tabular-nums">TEAM 09</span>
+            <h3 class="font-title text-title-md text-navy-blue">Morgaon Indians</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Owner: <strong class="text-navy-blue">Ishwar Chavhan</strong></p>
+          </article>
+          <article class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-4 shadow-sm flex flex-col gap-1.5">
+            <span class="font-mono text-label-sm text-royal-blue font-bold tabular-nums">TEAM 10</span>
+            <h3 class="font-title text-title-md text-navy-blue">Morgaon King</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Owner: <strong class="text-navy-blue">Appa Chavhan</strong></p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Approved Player Gallery Preview -->
+      <section class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section flex flex-col gap-6">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-navy-blue uppercase" data-design-text-token="headline-lg">Approved Player Gallery</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">Official squad members with verified jerseys and Digital Player ID cards.</p>
+          </div>
+          <a href="../player-gallery-profile/PlayerGalleryAndProfile.html" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-navy-blue text-on-navy-blue font-label text-label-lg hover:bg-royal-blue transition-colors duration-state-change">
+            <span>View Full Gallery &amp; ID Cards</span>
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <article class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-sm overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCmsf-zywStXL42jbtQYQGJcR5mIbH9l6wUR3_c7xHxWWSY0XamzWtKKgdATbB5EWiMD-kY196IMwMaxbtSycM6wugyWP74lW2QdZF8UI3EZCF9y8EuyVPbQGgC_k2S5yiYtq4DgtW7qmg6pAdxGXNhUvXtLBP_cnDDOBg8ltkg_bcXUE-0lApp4DgjnxBh5m0_bs8-Nd93_PNsbHt3RoeVoua-eKqpw3MVwTtCdJXmZ1b_Vxy-" alt="Rohit Patel" class="w-full h-56 object-cover" data-stitch-original-src="13ed4d0692ea5406===../../images/player_rohit.jpg">
+            <div class="p-4 flex-1 flex flex-col gap-2">
+              <div class="flex items-center justify-between">
+                <h3 class="font-title text-title-md text-navy-blue">Rohit Patel</h3>
+                <span class="px-2.5 py-0.5 rounded-full bg-golden-yellow text-on-golden-yellow font-mono text-mono-md font-bold tabular-nums">#45</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant">Batsman • 5 Yrs Exp</p>
+            </div>
+            <footer class="px-4 py-3 bg-light-surface-container-low border-t border-light-outline-variant">
+              <a href="../player-gallery-profile/PlayerGalleryAndProfile.html" class="w-full inline-flex items-center justify-center py-2 rounded-full bg-royal-blue text-on-royal-blue font-label text-label-sm hover:bg-navy-blue transition-colors duration-state-change">View Profile</a>
+            </footer>
+          </article>
+
+          <article class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-sm overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBy5UQqyg_R85yVvSro50XZnUTA2slH4ksF7MJe_LAsA_1qf1EFi8bVCd3AKqjJ7q8MJKIMpaNqWpB1SLA8l6YWAdOqxxwpEqGVzumA1MTdvk0PmUYZsyt5PQydAvyBMjSBbVvva5gJ2MXIJMVksoxc3d6tz-2yxCYnCVXGnhgqeOQx_YKvXF29JkJGFCsNyMu7kGULhO6PHhjkoLq_-MSjzGyOcDAow3NiYvYEVLGCx5O36ikql1Bk" alt="Vikram Jadeja" class="w-full h-56 object-cover" data-stitch-original-src="8708e6ca950097a4===../../images/player_vikram.jpg">
+            <div class="p-4 flex-1 flex flex-col gap-2">
+              <div class="flex items-center justify-between">
+                <h3 class="font-title text-title-md text-navy-blue">Vikram Jadeja</h3>
+                <span class="px-2.5 py-0.5 rounded-full bg-golden-yellow text-on-golden-yellow font-mono text-mono-md font-bold tabular-nums">#18</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant">Bowler • 4 Yrs Exp</p>
+            </div>
+            <footer class="px-4 py-3 bg-light-surface-container-low border-t border-light-outline-variant">
+              <a href="../player-gallery-profile/PlayerGalleryAndProfile.html" class="w-full inline-flex items-center justify-center py-2 rounded-full bg-royal-blue text-on-royal-blue font-label text-label-sm hover:bg-navy-blue transition-colors duration-state-change">View Profile</a>
+            </footer>
+          </article>
+
+          <article class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-sm overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDBE4iqbZ8WsPwbomvOotJZjgrFnpGlk9Ks6xpRc_dT0uQPUyaGftaOo-GochzT1hGknSH_x7TEN2vXKX-xLQp11S1vUL92W_FVcbkx6w3brqoknH-C24lRWXxiV24nvhuEV9fL718lRVFkTKwn7PppDDszSJI3kapUrQukw73OTHqxmN7fGMuEqE1WCv5x0uMTpyOubxUItwwjiXzym9Oi_G6ZPv3q5Uk0QVo3afeyomTrSIIB" alt="Sagar Chavhan" class="w-full h-56 object-cover" data-stitch-original-src="1f3f6240144fd5a9===../../images/player_sagar.jpg">
+            <div class="p-4 flex-1 flex flex-col gap-2">
+              <div class="flex items-center justify-between">
+                <h3 class="font-title text-title-md text-navy-blue">Sagar Chavhan</h3>
+                <span class="px-2.5 py-0.5 rounded-full bg-golden-yellow text-on-golden-yellow font-mono text-mono-md font-bold tabular-nums">#07</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant">Wicket Keeper • 6 Yrs Exp</p>
+            </div>
+            <footer class="px-4 py-3 bg-light-surface-container-low border-t border-light-outline-variant">
+              <a href="../player-gallery-profile/PlayerGalleryAndProfile.html" class="w-full inline-flex items-center justify-center py-2 rounded-full bg-royal-blue text-on-royal-blue font-label text-label-sm hover:bg-navy-blue transition-colors duration-state-change">View Profile</a>
+            </footer>
+          </article>
+
+          <article class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-sm overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAe2sVlRWBLIFmRpAN1KN2yaJ8tzc0J5O__z8Ur074qJcRWzyn6HCgS4h49LZDkWtBD0NqaVWlWSGcpnoHVJWMepSCwyp4OWWCo_IW9MXryIE8nRdhSR0Ll9FztRXHn8uUiNMcDjjIop986ADkCx67cjzlYVRObD6JHlKZnhnilsrTr3EgWdoMYrxe7Uti58Rk-9Erl3eu-qEcvANd_tGnLc6lIEAea6wk-i85fo0dviHHiAxslXg" alt="Arjun Rathod" class="w-full h-56 object-cover" data-stitch-original-src="376dbb9463c5141c===../../images/player_arjun.jpg">
+            <div class="p-4 flex-1 flex flex-col gap-2">
+              <div class="flex items-center justify-between">
+                <h3 class="font-title text-title-md text-navy-blue">Arjun Rathod</h3>
+                <span class="px-2.5 py-0.5 rounded-full bg-golden-yellow text-on-golden-yellow font-mono text-mono-md font-bold tabular-nums">#10</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant">All-Rounder • 7 Yrs Exp</p>
+            </div>
+            <footer class="px-4 py-3 bg-light-surface-container-low border-t border-light-outline-variant">
+              <a href="../player-gallery-profile/PlayerGalleryAndProfile.html" class="w-full inline-flex items-center justify-center py-2 rounded-full bg-royal-blue text-on-royal-blue font-label text-label-sm hover:bg-navy-blue transition-colors duration-state-change">View Profile</a>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- Contact Us & WhatsApp Section -->
+      <section id="contact" class="bg-light-surface-container-low border-t border-light-outline-variant py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 flex flex-col gap-3">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-navy-blue uppercase" data-design-text-token="headline-lg">Contact Moti Mata Cricket Club</h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant">Need help with registration, jersey numbers, or tournament rules? Reach our club desk directly on WhatsApp or visit the ground office.</p>
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="https://wa.me/919579326524" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-success-green text-on-success-green font-label text-label-lg shadow-sm hover:opacity-95 transition-opacity duration-state-change">
+                <span class="material-symbols-outlined text-xl" aria-hidden="true">chat</span>
+                <span>WhatsApp Club Desk (+91 9579326524)</span>
+              </a>
+              <a href="../admin-dashboard/AdminDashboard.html" class="inline-flex items-center gap-2 px-5 py-3 rounded-full border border-navy-blue text-navy-blue font-label text-label-lg hover:bg-navy-blue hover:text-on-navy-blue transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-xl" aria-hidden="true">lock</span>
+                <span>Admin Portal</span>
+              </a>
+            </div>
+          </div>
+          <div class="lg:col-span-5 bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-6 flex flex-col gap-3">
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-royal-blue" aria-hidden="true">location_on</span>
+              <span class="font-body text-body-md text-navy-blue">Moti Mata Cricket Ground, Main Stadium Road</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-royal-blue" aria-hidden="true">call</span>
+              <span class="font-mono text-mono-md text-navy-blue tabular-nums">+91 9579326524</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-royal-blue" aria-hidden="true">mail</span>
+              <span class="font-body text-body-md text-navy-blue">contact@motimatacricketclub.in</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-navy-blue text-on-navy-blue border-t border-light-primary-container">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-6 flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <span class="font-headline text-title-md text-golden-yellow">Moti Mata Cricket Club</span>
+          <span class="text-light-on-primary-container">|</span>
+          <span class="font-body text-body-md text-light-on-primary-container">Sports • Spirit • Success</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-3">
+          <a href="#contact" class="px-3 py-1.5 rounded-full bg-crimson-red text-on-crimson-red font-label text-label-sm">YouTube</a>
+          <a href="#contact" class="px-3 py-1.5 rounded-full bg-royal-blue text-on-royal-blue font-label text-label-sm">Facebook</a>
+          <a href="#contact" class="px-3 py-1.5 rounded-full bg-light-primary-container text-on-navy-blue font-label text-label-sm">Instagram</a>
+          <a href="https://wa.me/919579326524" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-golden-yellow text-on-golden-yellow font-label text-label-sm font-bold tabular-nums">
+            <span class="material-symbols-outlined text-sm" aria-hidden="true">call</span>
+            <span>Contact: +91 9579326524</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    document.getElementById('mobileMenuBtn').addEventListener('click', function () {
+      var menu = document.getElementById('mobileMenu');
+      menu.hidden = !menu.hidden;
+    });
+
+    document.querySelectorAll('.tourney-tab').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var target = btn.getAttribute('data-tab');
+        document.querySelectorAll('.tourney-tab').forEach(function (b) {
+          b.className = 'tourney-tab px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-navy-blue font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change';
+        });
+        btn.className = 'tourney-tab px-4 py-2 rounded-full bg-navy-blue text-on-navy-blue font-label text-label-lg transition-colors duration-state-change';
+        document.querySelectorAll('.tourney-panel').forEach(function (p) {
+          p.hidden = p.id !== 'tab-' + target;
+        });
+      });
+    });
+  </script>
+
+
+</body></html>

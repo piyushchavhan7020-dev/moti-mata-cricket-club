@@ -1,0 +1,464 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard &amp; Notification Settings — Moti Mata Cricket Club</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7800b1fc87960166===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy-blue': '#0A1E4D',
+        'on-navy-blue': '#FFFFFF',
+        'royal-blue': '#1D4ED8',
+        'on-royal-blue': '#FFFFFF',
+        'golden-yellow': '#FACC15',
+        'on-golden-yellow': '#0A1E4D',
+        'crimson-red': '#DC2626',
+        'on-crimson-red': '#FFFFFF',
+        'success-green': '#15803D',
+        'on-success-green': '#FFFFFF',
+        'warning-amber': '#B45309',
+        'on-warning-amber': '#FFFFFF',
+        'light-primary': '#0A1E4D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#162D66',
+        'light-on-primary-container': '#DBE1FF',
+        'light-secondary': '#1D4ED8',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DBE1FF',
+        'light-on-secondary-container': '#001551',
+        'light-tertiary': '#93000B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDAD6',
+        'light-on-tertiary-container': '#410002',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF8FD',
+        'light-on-background': '#1B1B1F',
+        'light-surface': '#FBF8FD',
+        'light-surface-dim': '#DBD9DE',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F7',
+        'light-surface-container': '#EFEDF2',
+        'light-surface-container-high': '#E9E7EC',
+        'light-surface-container-highest': '#E4E2E6',
+        'light-on-surface': '#1B1B1F',
+        'light-surface-variant': '#E2E2EC',
+        'light-on-surface-variant': '#45464F',
+        'light-outline': '#757680',
+        'light-outline-variant': '#C5C6D0',
+        'light-inverse-surface': '#303034',
+        'light-inverse-on-surface': '#F2F0F5',
+        'light-inverse-primary': '#B4C5FD',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Oswald"', 'sans-serif'],
+        'headline': ['"Oswald"', 'sans-serif'],
+        'title': ['"Lexend"', 'sans-serif'],
+        'body': ['"Lexend"', 'sans-serif'],
+        'label': ['"Lexend"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Club Header -->
+    <header class="sticky top-0 z-40 bg-navy-blue text-on-navy-blue border-b border-light-primary-container shadow-md">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-3 flex items-center justify-between gap-4">
+        <a href="../moti-mata-home/MotiMataHome.html" class="flex items-center gap-2.5 min-w-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOjHvGigCzMFjvxc8Ebdigrsi6LTg36UsVC4ROLv9mADGJ71z7X_JPZh-aChm_2Cs6y035aJ99Njz6VfsGwSKHrk8RE-VLFQ91mneXVz6DFezhouO9KW9W59YdoJwN1pv2SRIwNmiqR5_PdLFUYdTK7qI_y2xJ2dVkYpnTMNY2z9uifInAgDlnJcwHKBgWVy_YfQv7lM98uxkSJaOwBbiABMI1EoJnwWhFxyNsZ7wGUDt9aQ" alt="Moti Mata Cricket Club Emblem" class="w-10 h-10 sm:w-12 sm:h-12 rounded-full object-cover border-2 border-golden-yellow bg-light-surface-container-lowest shrink-0" data-stitch-original-src="a2e2dc04956b13af===../../images/club_logo.jpg">
+          <div class="flex flex-col min-w-0">
+            <span class="font-display text-title-md sm:text-headline-md text-golden-yellow tracking-wide uppercase leading-none">MOTI MATA CRICKET CLUB</span>
+            <span class="font-label text-label-sm text-light-on-primary-container tracking-wider uppercase mt-1">Together We Play, Together We Win</span>
+          </div>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-2" aria-label="Main Navigation">
+          <a href="../moti-mata-home/MotiMataHome.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-on-navy-blue hover:bg-light-primary-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">home</span>
+            <span>Home</span>
+          </a>
+          <a href="../moti-mata-home/MotiMataHome.html#tournament" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-on-navy-blue hover:bg-light-primary-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">emoji_events</span>
+            <span>Tournament</span>
+          </a>
+          <a href="../player-registration/PlayerRegistration.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-on-navy-blue hover:bg-light-primary-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">how_to_reg</span>
+            <span>Register</span>
+          </a>
+          <a href="../player-gallery-profile/PlayerGalleryAndProfile.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-on-navy-blue hover:bg-light-primary-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">groups</span>
+            <span>Player Gallery</span>
+          </a>
+          <a href="AdminDashboard.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-golden-yellow text-on-golden-yellow font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">admin_panel_settings</span>
+            <span>Admin Dashboard</span>
+          </a>
+        </nav>
+
+        <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-primary-container text-on-navy-blue">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+      <div id="mobileMenu" hidden class="lg:hidden bg-light-primary-container border-t border-navy-blue px-gutter-md py-4 flex flex-col gap-2">
+        <a href="../moti-mata-home/MotiMataHome.html" class="px-4 py-2.5 rounded-full text-on-navy-blue hover:bg-navy-blue font-label text-label-lg">Home</a>
+        <a href="../player-registration/PlayerRegistration.html" class="px-4 py-2.5 rounded-full text-on-navy-blue hover:bg-navy-blue font-label text-label-lg">Player Registration (₹401)</a>
+        <a href="../player-gallery-profile/PlayerGalleryAndProfile.html" class="px-4 py-2.5 rounded-full text-on-navy-blue hover:bg-navy-blue font-label text-label-lg">Player Gallery</a>
+        <a href="AdminDashboard.html" class="px-4 py-2.5 rounded-full bg-golden-yellow text-on-golden-yellow font-label text-label-lg">Admin Dashboard</a>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-page-margin py-8 flex flex-col gap-8">
+
+      <!-- Admin Top Bar -->
+      <section class="flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-navy-blue uppercase">Club Admin Control Center</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant">Authorised access for player approvals, ₹401 UTR payment verification, and WhatsApp/Email/SMS automation.</p>
+        </div>
+        <div class="flex items-center gap-3">
+          <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-success-green text-on-success-green font-label text-label-sm">
+            <span class="material-symbols-outlined text-sm" aria-hidden="true">verified_user</span>
+            <span>Admin Session Active</span>
+          </span>
+          <button type="button" onclick="showAdminToast(&#39;Exported player &amp; payment report summary.&#39;)" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-navy-blue text-on-navy-blue font-label text-label-sm hover:bg-royal-blue">
+            <span class="material-symbols-outlined text-base" aria-hidden="true">table_view</span>
+            <span>Export to Excel</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Toast Feedback -->
+      <div id="adminToast" hidden role="status" class="p-3.5 rounded-md bg-success-green text-on-success-green font-label text-label-lg flex items-center justify-between shadow-sm">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined" aria-hidden="true">notifications_active</span>
+          <span id="adminToastText">Action completed.</span>
+        </div>
+        <button type="button" onclick="document.getElementById(&#39;adminToast&#39;).hidden = true" class="text-on-success-green font-label text-label-sm">Dismiss</button>
+      </div>
+
+      <!-- 10 Requested Dashboard Statistics -->
+      <section class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+        <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-4 shadow-sm">
+          <span class="font-label text-label-sm text-light-on-surface-variant">Total Players</span>
+          <p class="font-headline text-headline-lg text-navy-blue tabular-nums mt-1">128</p>
+        </div>
+        <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-4 shadow-sm">
+          <span class="font-label text-label-sm text-light-on-surface-variant">Successful Regs</span>
+          <p class="font-headline text-headline-lg text-success-green tabular-nums mt-1">116</p>
+        </div>
+        <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-4 shadow-sm">
+          <span class="font-label text-label-sm text-light-on-surface-variant">Pending Regs</span>
+          <p class="font-headline text-headline-lg text-warning-amber tabular-nums mt-1">12</p>
+        </div>
+        <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-4 shadow-sm">
+          <span class="font-label text-label-sm text-light-on-surface-variant">Successful Payments</span>
+          <p class="font-headline text-headline-lg text-success-green tabular-nums mt-1">116</p>
+        </div>
+        <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-4 shadow-sm">
+          <span class="font-label text-label-sm text-light-on-surface-variant">Pending Payments</span>
+          <p class="font-headline text-headline-lg text-crimson-red tabular-nums mt-1">12</p>
+        </div>
+        <div class="bg-navy-blue text-on-navy-blue rounded-md p-4 shadow-sm">
+          <span class="font-label text-label-sm text-golden-yellow">Total Revenue</span>
+          <p class="font-headline text-headline-lg text-on-navy-blue tabular-nums mt-1">₹46,516</p>
+        </div>
+        <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-4 shadow-sm">
+          <span class="font-label text-label-sm text-light-on-surface-variant">Batsmen</span>
+          <p class="font-headline text-headline-lg text-royal-blue tabular-nums mt-1">44</p>
+        </div>
+        <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-4 shadow-sm">
+          <span class="font-label text-label-sm text-light-on-surface-variant">Bowlers</span>
+          <p class="font-headline text-headline-lg text-royal-blue tabular-nums mt-1">38</p>
+        </div>
+        <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-4 shadow-sm">
+          <span class="font-label text-label-sm text-light-on-surface-variant">Wicket Keepers</span>
+          <p class="font-headline text-headline-lg text-royal-blue tabular-nums mt-1">16</p>
+        </div>
+        <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-4 shadow-sm">
+          <span class="font-label text-label-sm text-light-on-surface-variant">All-Rounders</span>
+          <p class="font-headline text-headline-lg text-royal-blue tabular-nums mt-1">30</p>
+        </div>
+      </section>
+
+      <!-- Admin Sub-Navigation Tabs -->
+      <div class="flex flex-wrap items-center gap-2 border-b border-light-outline-variant pb-3">
+        <button type="button" data-admin-tab="payments" class="admin-tab px-5 py-2.5 rounded-full bg-navy-blue text-on-navy-blue font-label text-label-lg">Payment Verification (UTR)</button>
+        <button type="button" data-admin-tab="players" class="admin-tab px-5 py-2.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-navy-blue font-label text-label-lg">Player &amp; Aadhaar Management</button>
+        <button type="button" data-admin-tab="settings" class="admin-tab px-5 py-2.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-navy-blue font-label text-label-lg">Notification &amp; API Settings</button>
+      </div>
+
+      <!-- TAB 1: PAYMENT VERIFICATION -->
+      <section id="admin-tab-payments" class="admin-panel bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-sm overflow-hidden">
+        <header class="bg-navy-blue text-on-navy-blue px-6 py-4 flex flex-wrap items-center justify-between gap-2">
+          <h2 class="font-title text-title-lg">Pending &amp; Verified ₹401 Transactions</h2>
+          <span class="font-label text-label-sm text-golden-yellow">Approving triggers WhatsApp (+91 9579326524), Email &amp; Player SMS</span>
+        </header>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+              <tr>
+                <th class="px-4 py-3 font-label text-label-sm text-navy-blue uppercase">Reg ID</th>
+                <th class="px-4 py-3 font-label text-label-sm text-navy-blue uppercase">Player</th>
+                <th class="px-4 py-3 font-label text-label-sm text-navy-blue uppercase">UTR Number</th>
+                <th class="px-4 py-3 font-label text-label-sm text-navy-blue uppercase">Amount</th>
+                <th class="px-4 py-3 font-label text-label-sm text-navy-blue uppercase">Status</th>
+                <th class="px-4 py-3 font-label text-label-sm text-navy-blue uppercase text-right">Actions</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-light-outline-variant">
+              <tr>
+                <td class="px-4 py-3 font-mono text-mono-md text-navy-blue tabular-nums">MMCC-2026-109</td>
+                <td class="px-4 py-3 font-body text-body-md font-semibold text-navy-blue">Karan Deshmukh (Bowler • #23)</td>
+                <td class="px-4 py-3 font-mono text-mono-md text-royal-blue tabular-nums">435812904412</td>
+                <td class="px-4 py-3 font-mono text-mono-md font-bold text-crimson-red tabular-nums">₹401</td>
+                <td class="px-4 py-3"><span id="payStatus-109" class="px-3 py-1 rounded-full bg-warning-amber text-on-warning-amber font-label text-label-sm">PENDING VERIFICATION</span></td>
+                <td class="px-4 py-3 text-right flex items-center justify-end gap-2">
+                  <button type="button" onclick="approvePayment(&#39;109&#39;, &#39;Karan Deshmukh&#39;, &#39;435812904412&#39;)" class="px-3.5 py-1.5 rounded-full bg-success-green text-on-success-green font-label text-label-sm">Verify &amp; Approve</button>
+                  <button type="button" onclick="showAdminToast(&#39;Transaction 435812904412 marked as Failed.&#39;)" class="px-3.5 py-1.5 rounded-full bg-crimson-red text-on-crimson-red font-label text-label-sm">Reject</button>
+                </td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3 font-mono text-mono-md text-navy-blue tabular-nums">MMCC-2026-045</td>
+                <td class="px-4 py-3 font-body text-body-md font-semibold text-navy-blue">Rohit Patel (Batsman • #45)</td>
+                <td class="px-4 py-3 font-mono text-mono-md text-royal-blue tabular-nums">435799812034</td>
+                <td class="px-4 py-3 font-mono text-mono-md font-bold text-navy-blue tabular-nums">₹401</td>
+                <td class="px-4 py-3"><span class="px-3 py-1 rounded-full bg-success-green text-on-success-green font-label text-label-sm">SUCCESSFUL</span></td>
+                <td class="px-4 py-3 text-right">
+                  <button type="button" onclick="showAdminToast(&#39;Receipt MMCC-2026-045 opened.&#39;)" class="px-3.5 py-1.5 rounded-full border border-navy-blue text-navy-blue font-label text-label-sm">View Receipt</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- TAB 2: PLAYER & AADHAAR MANAGEMENT -->
+      <section id="admin-tab-players" hidden class="admin-panel bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-sm overflow-hidden">
+        <header class="bg-navy-blue text-on-navy-blue px-6 py-4 flex flex-wrap items-center justify-between gap-2">
+          <h2 class="font-title text-title-lg">Restricted Player &amp; Aadhaar Records</h2>
+          <span class="font-label text-label-sm text-golden-yellow">Authorised Admin View Only</span>
+        </header>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+              <tr>
+                <th class="px-4 py-3 font-label text-label-sm text-navy-blue uppercase">Player</th>
+                <th class="px-4 py-3 font-label text-label-sm text-navy-blue uppercase">Role &amp; Jersey</th>
+                <th class="px-4 py-3 font-label text-label-sm text-navy-blue uppercase">Mobile / WhatsApp</th>
+                <th class="px-4 py-3 font-label text-label-sm text-navy-blue uppercase">Aadhaar Docs</th>
+                <th class="px-4 py-3 font-label text-label-sm text-navy-blue uppercase text-right">Approval</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-light-outline-variant">
+              <tr>
+                <td class="px-4 py-3 font-title text-title-md text-navy-blue">Rohit Patel</td>
+                <td class="px-4 py-3 font-body text-body-md">Batsman • ROHIT (#45, L)</td>
+                <td class="px-4 py-3 font-mono text-mono-md tabular-nums">+91 98230 11223</td>
+                <td class="px-4 py-3"><span class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Front &amp; Back Verified</span></td>
+                <td class="px-4 py-3 text-right"><span class="px-3 py-1 rounded-full bg-success-green text-on-success-green font-label text-label-sm">APPROVED</span></td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3 font-title text-title-md text-navy-blue">Karan Deshmukh</td>
+                <td class="px-4 py-3 font-body text-body-md">Bowler • KARAN (#23, XL)</td>
+                <td class="px-4 py-3 font-mono text-mono-md tabular-nums">+91 97654 33210</td>
+                <td class="px-4 py-3"><span class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Front &amp; Back Uploaded</span></td>
+                <td class="px-4 py-3 text-right">
+                  <button type="button" onclick="showAdminToast(&#39;Player Karan Deshmukh approved and added to Public Gallery.&#39;)" class="px-3.5 py-1.5 rounded-full bg-royal-blue text-on-royal-blue font-label text-label-sm">Approve Player</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- TAB 3: NOTIFICATION & API SETTINGS -->
+      <section id="admin-tab-settings" hidden class="admin-panel grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-7 bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col gap-4">
+          <h2 class="font-title text-title-lg text-navy-blue border-b border-light-outline-variant pb-2">Notification &amp; Gateway Configuration</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-navy-blue">Admin WhatsApp Number (Official)</span>
+              <input type="text" value="+91 9579326524" class="rounded border border-light-outline-variant px-3 py-2 font-mono text-mono-md">
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-navy-blue">Admin Email Address</span>
+              <input type="email" value="admin@motimatacricketclub.in" class="rounded border border-light-outline-variant px-3 py-2 text-body-md">
+            </label>
+            <label class="flex flex-col gap-1 sm:col-span-2">
+              <span class="font-label text-label-sm text-navy-blue">Website Creator Email Address (Email-Only Alerts)</span>
+              <input type="email" value="creator@motimatacricketclub.in" class="rounded border border-light-outline-variant px-3 py-2 text-body-md">
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-navy-blue">WhatsApp Business Cloud API Token</span>
+              <input type="password" value="waba_live_••••••••••••9579" class="rounded border border-light-outline-variant px-3 py-2 font-mono text-mono-md">
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-navy-blue">SMS Gateway API Key</span>
+              <input type="password" value="sms_live_••••••••••••401" class="rounded border border-light-outline-variant px-3 py-2 font-mono text-mono-md">
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-navy-blue">Email SMTP Host &amp; Port</span>
+              <input type="text" value="smtp.motimatacricketclub.in:587" class="rounded border border-light-outline-variant px-3 py-2 font-mono text-mono-md">
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-navy-blue">Payment Webhook Secret</span>
+              <input type="password" value="whsec_••••••••••••mmcc" class="rounded border border-light-outline-variant px-3 py-2 font-mono text-mono-md">
+            </label>
+          </div>
+          <div class="pt-2">
+            <button type="button" onclick="showAdminToast(&#39;Notification &amp; API credentials saved securely.&#39;)" class="px-6 py-2.5 rounded-full bg-royal-blue text-on-royal-blue font-label text-label-lg hover:bg-navy-blue">Save Settings</button>
+          </div>
+        </div>
+
+        <!-- Club QR & Notification Delivery Log -->
+        <div class="lg:col-span-5 flex flex-col gap-6">
+          <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-5 shadow-sm flex items-center gap-4">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDlPx_rhZCxK-tUM7v_mGoTkPLPheHDK5aIXcBNdAYbwvmRJmi436wRRxF6-UxPQ8lbZ0a4NLRcpPyVmHtzLiltToel8WuA3-RSahPfrgP52V-f04LFXNXQPuIuQHd2L1W97hYSBYj7gaybc_LqPAqFIXSrNMgbhlGD9r1ipH5jnHdMiUFrB0Ili8r1awBbHMLVXwvevOXLdDs1o1y7y9zts97JzhsuwgVnkBBDi5-HSzS72AbhqdtLpLR3" alt="Active Club Payment QR" class="w-24 h-auto rounded border border-light-outline-variant" data-stitch-original-src="ea6c3a9d63a0bd5c===../../uploads/qr-ce218d.jpg">
+            <div>
+              <h3 class="font-title text-title-md text-navy-blue">Club Payment QR Code</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">PIYUSH SUBHASH CHAVHAN • ₹401</p>
+              <span class="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-success-green text-on-success-green font-label text-label-sm">ACTIVE</span>
+            </div>
+          </div>
+
+          <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-5 shadow-sm flex flex-col gap-3">
+            <h3 class="font-title text-title-md text-navy-blue">Recent Notification History</h3>
+            <div class="p-3 rounded bg-light-surface-container-low border border-light-outline-variant text-label-sm flex flex-col gap-1">
+              <div class="flex items-center justify-between">
+                <span class="font-bold text-navy-blue">WhatsApp → +91 9579326524</span>
+                <span class="text-success-green font-bold">DELIVERED</span>
+              </div>
+              <p class="text-light-on-surface-variant">Payment Alert: Rohit Patel (MMCC-2026-045) ₹401 SUCCESSFUL</p>
+            </div>
+            <div class="p-3 rounded bg-light-surface-container-low border border-light-outline-variant text-label-sm flex flex-col gap-1">
+              <div class="flex items-center justify-between">
+                <span class="font-bold text-navy-blue">Email → Creator &amp; Admin</span>
+                <span class="text-success-green font-bold">DELIVERED</span>
+              </div>
+              <p class="text-light-on-surface-variant">New Payment Verification Request: Karan Deshmukh (₹401)</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-navy-blue text-on-navy-blue border-t border-light-primary-container">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-6 flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <span class="font-headline text-title-md text-golden-yellow">Moti Mata Cricket Club</span>
+          <span class="text-light-on-primary-container">|</span>
+          <span class="font-body text-body-md text-light-on-primary-container">Sports • Spirit • Success</span>
+        </div>
+        <a href="https://wa.me/919579326524" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-golden-yellow text-on-golden-yellow font-label text-label-sm font-bold tabular-nums">
+          <span class="material-symbols-outlined text-sm" aria-hidden="true">call</span>
+          <span>Admin WhatsApp: +91 9579326524</span>
+        </a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.querySelectorAll('.admin-tab').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var target = btn.getAttribute('data-admin-tab');
+        document.querySelectorAll('.admin-tab').forEach(function (b) {
+          b.className = 'admin-tab px-5 py-2.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-navy-blue font-label text-label-lg';
+        });
+        btn.className = 'admin-tab px-5 py-2.5 rounded-full bg-navy-blue text-on-navy-blue font-label text-label-lg';
+        document.querySelectorAll('.admin-panel').forEach(function (p) {
+          p.hidden = p.id !== 'admin-tab-' + target;
+        });
+      });
+    });
+
+    function showAdminToast(msg) {
+      var t = document.getElementById('adminToast');
+      document.getElementById('adminToastText').textContent = msg;
+      t.hidden = false;
+    }
+
+    function approvePayment(id, name, utr) {
+      var badge = document.getElementById('payStatus-' + id);
+      if (badge) {
+        badge.textContent = 'SUCCESSFUL';
+        badge.className = 'px-3 py-1 rounded-full bg-success-green text-on-success-green font-label text-label-sm';
+      }
+      showAdminToast('Payment ₹401 verified for ' + name + ' (UTR: ' + utr + '). WhatsApp sent to +91 9579326524, Email to Admin/Creator & SMS to Player.');
+    }
+
+    document.getElementById('mobileMenuBtn').addEventListener('click', function () {
+      var menu = document.getElementById('mobileMenu');
+      menu.hidden = !menu.hidden;
+    });
+  </script>
+
+
+</body></html>

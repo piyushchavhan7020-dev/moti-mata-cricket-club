@@ -1,0 +1,432 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Player Gallery &amp; Digital ID Card — Moti Mata Cricket Club</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7800b1fc87960166===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy-blue': '#0A1E4D',
+        'on-navy-blue': '#FFFFFF',
+        'royal-blue': '#1D4ED8',
+        'on-royal-blue': '#FFFFFF',
+        'golden-yellow': '#FACC15',
+        'on-golden-yellow': '#0A1E4D',
+        'crimson-red': '#DC2626',
+        'on-crimson-red': '#FFFFFF',
+        'success-green': '#15803D',
+        'on-success-green': '#FFFFFF',
+        'warning-amber': '#B45309',
+        'on-warning-amber': '#FFFFFF',
+        'light-primary': '#0A1E4D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#162D66',
+        'light-on-primary-container': '#DBE1FF',
+        'light-secondary': '#1D4ED8',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DBE1FF',
+        'light-on-secondary-container': '#001551',
+        'light-tertiary': '#93000B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDAD6',
+        'light-on-tertiary-container': '#410002',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF8FD',
+        'light-on-background': '#1B1B1F',
+        'light-surface': '#FBF8FD',
+        'light-surface-dim': '#DBD9DE',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F7',
+        'light-surface-container': '#EFEDF2',
+        'light-surface-container-high': '#E9E7EC',
+        'light-surface-container-highest': '#E4E2E6',
+        'light-on-surface': '#1B1B1F',
+        'light-surface-variant': '#E2E2EC',
+        'light-on-surface-variant': '#45464F',
+        'light-outline': '#757680',
+        'light-outline-variant': '#C5C6D0',
+        'light-inverse-surface': '#303034',
+        'light-inverse-on-surface': '#F2F0F5',
+        'light-inverse-primary': '#B4C5FD',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Oswald"', 'sans-serif'],
+        'headline': ['"Oswald"', 'sans-serif'],
+        'title': ['"Lexend"', 'sans-serif'],
+        'body': ['"Lexend"', 'sans-serif'],
+        'label': ['"Lexend"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Club Header -->
+    <header class="sticky top-0 z-40 bg-navy-blue text-on-navy-blue border-b border-light-primary-container shadow-md">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-3 flex items-center justify-between gap-4">
+        <a href="../moti-mata-home/MotiMataHome.html" class="flex items-center gap-2.5 min-w-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOjHvGigCzMFjvxc8Ebdigrsi6LTg36UsVC4ROLv9mADGJ71z7X_JPZh-aChm_2Cs6y035aJ99Njz6VfsGwSKHrk8RE-VLFQ91mneXVz6DFezhouO9KW9W59YdoJwN1pv2SRIwNmiqR5_PdLFUYdTK7qI_y2xJ2dVkYpnTMNY2z9uifInAgDlnJcwHKBgWVy_YfQv7lM98uxkSJaOwBbiABMI1EoJnwWhFxyNsZ7wGUDt9aQ" alt="Moti Mata Cricket Club Emblem" class="w-10 h-10 sm:w-12 sm:h-12 rounded-full object-cover border-2 border-golden-yellow bg-light-surface-container-lowest shrink-0" data-stitch-original-src="a2e2dc04956b13af===../../images/club_logo.jpg">
+          <div class="flex flex-col min-w-0">
+            <span class="font-display text-title-md sm:text-headline-md text-golden-yellow tracking-wide uppercase leading-none">MOTI MATA CRICKET CLUB</span>
+            <span class="font-label text-label-sm text-light-on-primary-container tracking-wider uppercase mt-1">Together We Play, Together We Win</span>
+          </div>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-2" aria-label="Main Navigation">
+          <a href="../moti-mata-home/MotiMataHome.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-on-navy-blue hover:bg-light-primary-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">home</span>
+            <span>Home</span>
+          </a>
+          <a href="../moti-mata-home/MotiMataHome.html#tournament" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-on-navy-blue hover:bg-light-primary-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">emoji_events</span>
+            <span>Tournament</span>
+          </a>
+          <a href="../player-registration/PlayerRegistration.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-on-navy-blue hover:bg-light-primary-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">how_to_reg</span>
+            <span>Register</span>
+          </a>
+          <a href="PlayerGalleryAndProfile.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-golden-yellow text-on-golden-yellow font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">groups</span>
+            <span>Player Gallery</span>
+          </a>
+          <a href="../admin-dashboard/AdminDashboard.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-golden-yellow text-golden-yellow hover:bg-golden-yellow hover:text-on-golden-yellow font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">admin_panel_settings</span>
+            <span>Admin Login</span>
+          </a>
+        </nav>
+
+        <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-primary-container text-on-navy-blue">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+      <div id="mobileMenu" hidden class="lg:hidden bg-light-primary-container border-t border-navy-blue px-gutter-md py-4 flex flex-col gap-2">
+        <a href="../moti-mata-home/MotiMataHome.html" class="px-4 py-2.5 rounded-full text-on-navy-blue hover:bg-navy-blue font-label text-label-lg">Home</a>
+        <a href="../player-registration/PlayerRegistration.html" class="px-4 py-2.5 rounded-full text-on-navy-blue hover:bg-navy-blue font-label text-label-lg">Player Registration (₹401)</a>
+        <a href="PlayerGalleryAndProfile.html" class="px-4 py-2.5 rounded-full bg-golden-yellow text-on-golden-yellow font-label text-label-lg">Player Gallery</a>
+        <a href="../admin-dashboard/AdminDashboard.html" class="px-4 py-2.5 rounded-full text-golden-yellow hover:bg-navy-blue font-label text-label-lg">Admin Login</a>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-page-margin py-8 flex flex-col gap-8">
+
+      <!-- Search & Role Filter Bar -->
+      <section class="flex flex-col md:flex-row md:items-center justify-between gap-4 bg-light-surface-container-lowest p-5 rounded-md border border-light-outline-variant shadow-sm">
+        <div>
+          <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-navy-blue uppercase">Official Player Gallery</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant">Select any approved player to inspect their Public Profile &amp; Digital Player Identity Card.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-3">
+          <input id="gallerySearch" type="search" placeholder="Search player or ID..." oninput="filterGallery()" class="rounded-full border border-light-outline-variant px-4 py-2 text-body-md focus:border-royal-blue">
+          <select id="roleFilter" onchange="filterGallery()" class="rounded-full border border-light-outline-variant px-4 py-2 text-body-md focus:border-royal-blue">
+            <option value="All">All Roles</option>
+            <option value="Batsman">Batsman</option>
+            <option value="Bowler">Bowler</option>
+            <option value="Wicket Keeper">Wicket Keeper</option>
+            <option value="All-Rounder">All-Rounder</option>
+          </select>
+        </div>
+      </section>
+
+      <!-- Split View: Approved Gallery Grid + Selected Player Profile & Digital ID Card -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+        <!-- Left: Approved Players Grid -->
+        <section id="galleryGrid" class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <!-- Populated by JS -->
+        </section>
+
+        <!-- Right: Individual Player Profile & Digital ID Card -->
+        <section class="lg:col-span-6 flex flex-col gap-6">
+
+          <!-- Public Profile Card -->
+          <article class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-sm overflow-hidden">
+            <header class="bg-navy-blue text-on-navy-blue px-6 py-4 flex items-center justify-between">
+              <div class="flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-golden-yellow" aria-hidden="true">badge</span>
+                <h2 class="font-title text-title-lg">Player Public Profile</h2>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-success-green text-on-success-green font-label text-label-sm">APPROVED</span>
+            </header>
+
+            <div class="p-6 flex flex-col gap-5">
+              <div class="flex items-center gap-4">
+                <img id="profPhoto" src="https://lh3.googleusercontent.com/aida/ALJJyrCmsf-zywStXL42jbtQYQGJcR5mIbH9l6wUR3_c7xHxWWSY0XamzWtKKgdATbB5EWiMD-kY196IMwMaxbtSycM6wugyWP74lW2QdZF8UI3EZCF9y8EuyVPbQGgC_k2S5yiYtq4DgtW7qmg6pAdxGXNhUvXtLBP_cnDDOBg8ltkg_bcXUE-0lApp4DgjnxBh5m0_bs8-Nd93_PNsbHt3RoeVoua-eKqpw3MVwTtCdJXmZ1b_Vxy-" alt="Player Portrait" class="w-24 h-24 rounded-md object-cover border-2 border-golden-yellow" data-stitch-original-src="13ed4d0692ea5406===../../images/player_rohit.jpg">
+                <div class="flex flex-col gap-1">
+                  <h3 id="profName" class="font-headline text-headline-md text-navy-blue uppercase">Rohit Patel</h3>
+                  <p id="profIds" class="font-mono text-mono-md text-royal-blue tabular-nums">Player ID: MMCC-PL-045 • Reg: MMCC-2026-045</p>
+                  <div class="flex flex-wrap items-center gap-2 mt-1">
+                    <span id="profRole" class="px-2.5 py-0.5 rounded-full bg-navy-blue text-on-navy-blue font-label text-label-sm">Batsman</span>
+                    <span id="profPayStatus" class="px-2.5 py-0.5 rounded-full bg-success-green text-on-success-green font-label text-label-sm">Payment: SUCCESSFUL</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-body-md">
+                <div class="p-3 rounded bg-light-surface-container-low">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Jersey Name</span>
+                  <p id="profJerseyName" class="font-title text-title-md text-navy-blue">ROHIT</p>
+                </div>
+                <div class="p-3 rounded bg-light-surface-container-low">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Jersey Number</span>
+                  <p id="profJerseyNum" class="font-mono text-title-md font-bold text-light-tertiary tabular-nums">#45</p>
+                </div>
+                <div class="p-3 rounded bg-light-surface-container-low">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Jersey Size</span>
+                  <p id="profJerseySize" class="font-title text-title-md text-navy-blue">L</p>
+                </div>
+                <div class="p-3 rounded bg-light-surface-container-low">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Experience</span>
+                  <p id="profExp" class="font-body text-body-md text-navy-blue font-semibold">5+ Years</p>
+                </div>
+                <div class="p-3 rounded bg-light-surface-container-low">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Batting Style</span>
+                  <p id="profBat" class="font-body text-body-md text-navy-blue font-semibold">Right-Hand Bat</p>
+                </div>
+                <div class="p-3 rounded bg-light-surface-container-low">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Bowling Style</span>
+                  <p id="profBowl" class="font-body text-body-md text-navy-blue font-semibold">Right-Arm Spin</p>
+                </div>
+                <div class="p-3 rounded bg-light-surface-container-low">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Village / City</span>
+                  <p id="profVillage" class="font-body text-body-md text-navy-blue font-semibold">Moti Mata Nagar</p>
+                </div>
+                <div class="p-3 rounded bg-light-surface-container-low col-span-2">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Date of Birth</span>
+                  <p id="profDob" class="font-mono text-mono-md text-navy-blue tabular-nums">14/08/2001</p>
+                </div>
+              </div>
+
+              <!-- Public Privacy Notice -->
+              <div class="p-3 rounded bg-light-secondary-container/40 border border-royal-blue/30 flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-royal-blue text-lg mt-0.5" aria-hidden="true">shield_lock</span>
+                <p class="font-body text-label-sm text-navy-blue">
+                  <strong>Public Profile Privacy:</strong> Aadhaar Card, Mobile, WhatsApp, Email, Full Address, Emergency Contact, and Payment Transaction IDs are strictly hidden from public view and accessible only to authorised administrators.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Digital Player Identity Card -->
+          <article class="bg-navy-blue text-on-navy-blue rounded-md border-2 border-golden-yellow p-6 shadow-md flex flex-col gap-4">
+            <div class="flex items-center justify-between border-b border-light-primary-container pb-3">
+              <div class="flex items-center gap-2.5">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOjHvGigCzMFjvxc8Ebdigrsi6LTg36UsVC4ROLv9mADGJ71z7X_JPZh-aChm_2Cs6y035aJ99Njz6VfsGwSKHrk8RE-VLFQ91mneXVz6DFezhouO9KW9W59YdoJwN1pv2SRIwNmiqR5_PdLFUYdTK7qI_y2xJ2dVkYpnTMNY2z9uifInAgDlnJcwHKBgWVy_YfQv7lM98uxkSJaOwBbiABMI1EoJnwWhFxyNsZ7wGUDt9aQ" alt="Club Crest" class="w-10 h-10 rounded-full object-cover border border-golden-yellow" data-stitch-original-src="a2e2dc04956b13af===../../images/club_logo.jpg">
+                <div>
+                  <h3 class="font-headline text-title-lg text-golden-yellow uppercase leading-none">Digital Player Identity Card</h3>
+                  <span class="font-label text-label-sm text-light-on-primary-container">Season 2026 • Official Squad Member</span>
+                </div>
+              </div>
+              <span id="idCardNum" class="px-3 py-1 rounded-full bg-golden-yellow text-on-golden-yellow font-mono text-title-md font-bold tabular-nums">#45</span>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+              <div class="flex items-center gap-4">
+                <img id="idCardPhoto" src="https://lh3.googleusercontent.com/aida/ALJJyrCmsf-zywStXL42jbtQYQGJcR5mIbH9l6wUR3_c7xHxWWSY0XamzWtKKgdATbB5EWiMD-kY196IMwMaxbtSycM6wugyWP74lW2QdZF8UI3EZCF9y8EuyVPbQGgC_k2S5yiYtq4DgtW7qmg6pAdxGXNhUvXtLBP_cnDDOBg8ltkg_bcXUE-0lApp4DgjnxBh5m0_bs8-Nd93_PNsbHt3RoeVoua-eKqpw3MVwTtCdJXmZ1b_Vxy-" alt="ID Photo" class="w-20 h-24 rounded object-cover border-2 border-golden-yellow" data-stitch-original-src="13ed4d0692ea5406===../../images/player_rohit.jpg">
+                <div class="flex flex-col gap-1">
+                  <span id="idCardName" class="font-headline text-headline-md text-on-navy-blue uppercase">Rohit Patel</span>
+                  <span id="idCardRole" class="font-label text-label-lg text-golden-yellow">Batsman • L</span>
+                  <span id="idCardReg" class="font-mono text-mono-md text-light-on-primary-container tabular-nums">ID: MMCC-PL-045</span>
+                </div>
+              </div>
+
+              <!-- Verification QR Code SVG -->
+              <div class="bg-light-surface-container-lowest p-2 rounded flex flex-col items-center gap-1">
+                <svg class="w-20 h-20 text-navy-blue" viewBox="0 0 100 100" aria-label="Player Identity Verification QR">
+                  <rect width="100" height="100" fill="#FFFFFF"></rect>
+                  <rect x="8" y="8" width="24" height="24" fill="none" stroke="currentColor" stroke-width="4"></rect>
+                  <rect x="14" y="14" width="12" height="12" fill="currentColor"></rect>
+                  <rect x="68" y="8" width="24" height="24" fill="none" stroke="currentColor" stroke-width="4"></rect>
+                  <rect x="74" y="14" width="12" height="12" fill="currentColor"></rect>
+                  <rect x="8" y="68" width="24" height="24" fill="none" stroke="currentColor" stroke-width="4"></rect>
+                  <rect x="14" y="74" width="12" height="12" fill="currentColor"></rect>
+                  <rect x="40" y="12" width="8" height="8" fill="currentColor"></rect>
+                  <rect x="52" y="20" width="8" height="12" fill="currentColor"></rect>
+                  <rect x="40" y="40" width="20" height="20" fill="currentColor"></rect>
+                  <rect x="12" y="44" width="16" height="8" fill="currentColor"></rect>
+                  <rect x="68" y="44" width="20" height="8" fill="currentColor"></rect>
+                  <rect x="44" y="68" width="12" height="20" fill="currentColor"></rect>
+                  <rect x="68" y="68" width="20" height="20" fill="currentColor"></rect>
+                </svg>
+                <span class="font-mono text-label-sm text-navy-blue">VERIFY ID</span>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 pt-2 border-t border-light-primary-container">
+              <button type="button" onclick="showIdFeedback(&#39;Digital ID Card PDF view ready!&#39;)" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-golden-yellow text-on-golden-yellow font-label text-label-sm font-bold">
+                <span class="material-symbols-outlined text-base" aria-hidden="true">badge</span>
+                <span>Download PDF ID Card</span>
+              </button>
+              <button type="button" onclick="showIdFeedback(&#39;Profile update request sent to Admin for review.&#39;)" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-light-primary-container text-on-navy-blue font-label text-label-sm">
+                <span class="material-symbols-outlined text-base" aria-hidden="true">edit_note</span>
+                <span>Request Profile Update</span>
+              </button>
+            </div>
+            <p id="idFeedback" hidden class="font-label text-label-sm text-golden-yellow"></p>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-navy-blue text-on-navy-blue border-t border-light-primary-container">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-6 flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <span class="font-headline text-title-md text-golden-yellow">Moti Mata Cricket Club</span>
+          <span class="text-light-on-primary-container">|</span>
+          <span class="font-body text-body-md text-light-on-primary-container">Sports • Spirit • Success</span>
+        </div>
+        <a href="https://wa.me/919579326524" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-golden-yellow text-on-golden-yellow font-label text-label-sm font-bold tabular-nums">
+          <span class="material-symbols-outlined text-sm" aria-hidden="true">call</span>
+          <span>Contact: +91 9579326524</span>
+        </a>
+      </div>
+    </footer>
+  </div>
+
+  <script data-stitch-original-script="13ed4d0692ea5406===../../images/player_rohit.jpg|||8708e6ca950097a4===../../images/player_vikram.jpg|||1f3f6240144fd5a9===../../images/player_sagar.jpg|||376dbb9463c5141c===../../images/player_arjun.jpg">
+    var players = [
+      { id: 'MMCC-PL-045', reg: 'MMCC-2026-045', name: 'Rohit Patel', role: 'Batsman', jerseyName: 'ROHIT', jerseyNum: '45', size: 'L', exp: '5+ Years', bat: 'Right-Hand Bat', bowl: 'Right-Arm Spin', village: 'Moti Mata Nagar', dob: '14/08/2001', photo: 'https://lh3.googleusercontent.com/aida/ALJJyrCmsf-zywStXL42jbtQYQGJcR5mIbH9l6wUR3_c7xHxWWSY0XamzWtKKgdATbB5EWiMD-kY196IMwMaxbtSycM6wugyWP74lW2QdZF8UI3EZCF9y8EuyVPbQGgC_k2S5yiYtq4DgtW7qmg6pAdxGXNhUvXtLBP_cnDDOBg8ltkg_bcXUE-0lApp4DgjnxBh5m0_bs8-Nd93_PNsbHt3RoeVoua-eKqpw3MVwTtCdJXmZ1b_Vxy-' },
+      { id: 'MMCC-PL-018', reg: 'MMCC-2026-018', name: 'Vikram Jadeja', role: 'Bowler', jerseyName: 'VIKRAM', jerseyNum: '18', size: 'M', exp: '4 Years', bat: 'Right-Hand Bat', bowl: 'Right-Arm Fast', village: 'Keshavpur', dob: '22/03/2002', photo: 'https://lh3.googleusercontent.com/aida/ALJJyrBy5UQqyg_R85yVvSro50XZnUTA2slH4ksF7MJe_LAsA_1qf1EFi8bVCd3AKqjJ7q8MJKIMpaNqWpB1SLA8l6YWAdOqxxwpEqGVzumA1MTdvk0PmUYZsyt5PQydAvyBMjSBbVvva5gJ2MXIJMVksoxc3d6tz-2yxCYnCVXGnhgqeOQx_YKvXF29JkJGFCsNyMu7kGULhO6PHhjkoLq_-MSjzGyOcDAow3NiYvYEVLGCx5O36ikql1Bk' },
+      { id: 'MMCC-PL-007', reg: 'MMCC-2026-007', name: 'Sagar Chavhan', role: 'Wicket Keeper', jerseyName: 'SAGAR', jerseyNum: '07', size: 'L', exp: '6 Years', bat: 'Right-Hand Bat', bowl: 'None', village: 'Moti Mata Nagar', dob: '09/11/1999', photo: 'https://lh3.googleusercontent.com/aida/ALJJyrDBE4iqbZ8WsPwbomvOotJZjgrFnpGlk9Ks6xpRc_dT0uQPUyaGftaOo-GochzT1hGknSH_x7TEN2vXKX-xLQp11S1vUL92W_FVcbkx6w3brqoknH-C24lRWXxiV24nvhuEV9fL718lRVFkTKwn7PppDDszSJI3kapUrQukw73OTHqxmN7fGMuEqE1WCv5x0uMTpyOubxUItwwjiXzym9Oi_G6ZPv3q5Uk0QVo3afeyomTrSIIB' },
+      { id: 'MMCC-PL-010', reg: 'MMCC-2026-010', name: 'Arjun Rathod', role: 'All-Rounder', jerseyName: 'ARJUN', jerseyNum: '10', size: 'XL', exp: '7 Years', bat: 'Left-Hand Bat', bowl: 'Left-Arm Spin', village: 'Shrirampur', dob: '02/05/1998', photo: 'https://lh3.googleusercontent.com/aida/ALJJyrAe2sVlRWBLIFmRpAN1KN2yaJ8tzc0J5O__z8Ur074qJcRWzyn6HCgS4h49LZDkWtBD0NqaVWlWSGcpnoHVJWMepSCwyp4OWWCo_IW9MXryIE8nRdhSR0Ll9FztRXHn8uUiNMcDjjIop986ADkCx67cjzlYVRObD6JHlKZnhnilsrTr3EgWdoMYrxe7Uti58Rk-9Erl3eu-qEcvANd_tGnLc6lIEAea6wk-i85fo0dviHHiAxslXg' }
+    ];
+
+    function renderGallery(list) {
+      var grid = document.getElementById('galleryGrid');
+      grid.innerHTML = '';
+      list.forEach(function (p, idx) {
+        var card = document.createElement('article');
+        card.className = 'bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-sm overflow-hidden flex flex-col';
+        card.innerHTML =
+          '<img src="' + p.photo + '" alt="' + p.name + '" class="w-full h-48 object-cover">' +
+          '<div class="p-4 flex-1 flex flex-col gap-1.5">' +
+            '<div class="flex items-center justify-between">' +
+              '<h3 class="font-title text-title-md text-navy-blue">' + p.name + '</h3>' +
+              '<span class="px-2.5 py-0.5 rounded-full bg-golden-yellow text-on-golden-yellow font-mono text-mono-md font-bold tabular-nums">#' + p.jerseyNum + '</span>' +
+            '</div>' +
+            '<p class="font-body text-body-md text-light-on-surface-variant">' + p.role + ' • ' + p.exp + '</p>' +
+          '</div>' +
+          '<footer class="px-4 py-3 bg-light-surface-container-low border-t border-light-outline-variant">' +
+            '<button type="button" onclick="selectPlayer(\'' + p.id + '\')" class="w-full py-2 rounded-full bg-royal-blue text-on-royal-blue font-label text-label-sm hover:bg-navy-blue transition-colors duration-state-change">View Profile</button>' +
+          '</footer>';
+        grid.appendChild(card);
+      });
+    }
+
+    function selectPlayer(id) {
+      var p = players.find(function (x) { return x.id === id; }) || players[0];
+      document.getElementById('profPhoto').src = p.photo;
+      document.getElementById('profName').textContent = p.name;
+      document.getElementById('profIds').textContent = 'Player ID: ' + p.id + ' • Reg: ' + p.reg;
+      document.getElementById('profRole').textContent = p.role;
+      document.getElementById('profJerseyName').textContent = p.jerseyName;
+      document.getElementById('profJerseyNum').textContent = '#' + p.jerseyNum;
+      document.getElementById('profJerseySize').textContent = p.size;
+      document.getElementById('profExp').textContent = p.exp;
+      document.getElementById('profBat').textContent = p.bat;
+      document.getElementById('profBowl').textContent = p.bowl;
+      document.getElementById('profVillage').textContent = p.village;
+      document.getElementById('profDob').textContent = p.dob;
+
+      document.getElementById('idCardPhoto').src = p.photo;
+      document.getElementById('idCardName').textContent = p.name;
+      document.getElementById('idCardRole').textContent = p.role + ' • Size ' + p.size;
+      document.getElementById('idCardReg').textContent = 'ID: ' + p.id;
+      document.getElementById('idCardNum').textContent = '#' + p.jerseyNum;
+    }
+
+    function filterGallery() {
+      var q = document.getElementById('gallerySearch').value.toLowerCase();
+      var r = document.getElementById('roleFilter').value;
+      var filtered = players.filter(function (p) {
+        var matchRole = r === 'All' || p.role === r;
+        var matchQ = p.name.toLowerCase().indexOf(q) !== -1 || p.id.toLowerCase().indexOf(q) !== -1;
+        return matchRole && matchQ;
+      });
+      renderGallery(filtered);
+    }
+
+    function showIdFeedback(msg) {
+      var el = document.getElementById('idFeedback');
+      el.textContent = msg;
+      el.hidden = false;
+    }
+
+    document.getElementById('mobileMenuBtn').addEventListener('click', function () {
+      var menu = document.getElementById('mobileMenu');
+      menu.hidden = !menu.hidden;
+    });
+
+    renderGallery(players);
+    selectPlayer('MMCC-PL-045');
+  </script>
+
+
+</body></html>

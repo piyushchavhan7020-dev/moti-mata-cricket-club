@@ -1,0 +1,365 @@
+{
+  "entities": {
+    "Team": {
+      "title": "Team",
+      "description": "A participating franchise team in the Morgaon Cricket League.",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80,
+          "description": "Full franchise team name."
+        },
+        "shortCode": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 6,
+          "pattern": "^[A-Z0-9]+$",
+          "description": "Short scoreboard code for the team."
+        },
+        "ownerName": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80,
+          "description": "Team owner full name."
+        },
+        "captainName": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Designated team captain name."
+        },
+        "viceCaptainName": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Designated team vice-captain name."
+        },
+        "accentKey": {
+          "type": "string",
+          "enum": [
+            "royal",
+            "gold",
+            "crimson",
+            "emerald",
+            "teal",
+            "indigo",
+            "orange",
+            "violet",
+            "sky",
+            "maroon"
+          ],
+          "description": "Accent color theme key for the team card and profile page."
+        },
+        "tagline": {
+          "type": "string",
+          "maxLength": 140,
+          "description": "Short team motto or description."
+        },
+        "logoDataUrl": {
+          "type": "string",
+          "maxLength": 300000,
+          "description": "Optional compressed custom team logo data URL or https URL."
+        },
+        "jerseyDataUrl": {
+          "type": "string",
+          "maxLength": 300000,
+          "description": "Optional compressed custom team jersey image data URL or https URL."
+        },
+        "sortOrder": {
+          "type": "number",
+          "description": "Display ordering index."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server last update timestamp."
+        }
+      },
+      "required": ["name", "shortCode", "ownerName", "accentKey", "sortOrder", "createdAt", "updatedAt"]
+    },
+    "TeamRosterPlayer": {
+      "title": "TeamRosterPlayer",
+      "description": "A player assigned to a participating team roster.",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80,
+          "description": "Player full name."
+        },
+        "jerseyNum": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 3,
+          "pattern": "^[0-9]{1,3}$",
+          "description": "Mandatory jersey number from 0 to 999 (1 to 3 digits only)."
+        },
+        "role": {
+          "type": "string",
+          "enum": ["Batsman", "Bowler", "Wicket Keeper", "All-Rounder"],
+          "description": "Playing role."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp."
+        }
+      },
+      "required": ["name", "jerseyNum", "role", "createdAt"]
+    },
+    "ClubConfigSettings": {
+      "title": "ClubConfigSettings",
+      "description": "Public tournament settings controlled by the club administrator.",
+      "type": "object",
+      "properties": {
+        "restrictDuplicateJerseyNumbers": {
+          "type": "boolean",
+          "description": "When true, blocks duplicate jersey numbers during registration."
+        },
+        "registrationFee": {
+          "type": "number",
+          "description": "Registration fee in INR."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server update timestamp."
+        }
+      },
+      "required": ["restrictDuplicateJerseyNumbers", "registrationFee", "updatedAt"]
+    },
+    "PublicPlayer": {
+      "title": "PublicPlayer",
+      "description": "Non-PII approved player profile visible in the public Player Gallery.",
+      "type": "object",
+      "properties": {
+        "regId": {
+          "type": "string",
+          "maxLength": 32,
+          "pattern": "^[A-Za-z0-9\\-]+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "role": {
+          "type": "string",
+          "enum": ["Batsman", "Bowler", "Wicket Keeper", "All-Rounder"]
+        },
+        "jerseyName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 24
+        },
+        "jerseyNum": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 3,
+          "pattern": "^[0-9]{1,3}$",
+          "description": "Jersey number from 0 to 999 (1 to 3 digits only)."
+        },
+        "jerseySize": {
+          "type": "string",
+          "enum": ["S", "M", "L", "XL", "XXL", "XXXL"]
+        },
+        "experience": {
+          "type": "string",
+          "maxLength": 32
+        },
+        "battingStyle": {
+          "type": "string",
+          "maxLength": 32
+        },
+        "bowlingStyle": {
+          "type": "string",
+          "maxLength": 32
+        },
+        "village": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "dob": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "photo": {
+          "type": "string",
+          "maxLength": 300000
+        },
+        "approvalStatus": {
+          "type": "string",
+          "enum": ["APPROVED", "PENDING", "REJECTED"]
+        },
+        "paymentStatus": {
+          "type": "string",
+          "enum": ["SUCCESSFUL", "PENDING VERIFICATION", "FAILED"]
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "regId",
+        "name",
+        "role",
+        "jerseyName",
+        "jerseyNum",
+        "jerseySize",
+        "approvalStatus",
+        "paymentStatus",
+        "updatedAt"
+      ]
+    },
+    "PlayerRegistration": {
+      "title": "PlayerRegistration",
+      "description": "Private player registration submission containing PII and payment reference. Restricted to admin and owning user.",
+      "type": "object",
+      "properties": {
+        "ownerUid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "regId": {
+          "type": "string",
+          "maxLength": 32,
+          "pattern": "^[A-Za-z0-9\\-]+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "role": {
+          "type": "string",
+          "enum": ["Batsman", "Bowler", "Wicket Keeper", "All-Rounder"]
+        },
+        "jerseyName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 24
+        },
+        "jerseyNum": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 3,
+          "pattern": "^[0-9]{1,3}$",
+          "description": "Mandatory jersey number from 0 to 999 (1 to 3 digits only)."
+        },
+        "jerseySize": {
+          "type": "string",
+          "enum": ["S", "M", "L", "XL", "XXL", "XXXL"]
+        },
+        "mobile": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 15,
+          "pattern": "^[0-9]{10,15}$"
+        },
+        "email": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "village": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "utrNumber": {
+          "type": "string",
+          "minLength": 6,
+          "maxLength": 40,
+          "pattern": "^[A-Za-z0-9]+$"
+        },
+        "paymentMode": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "amount": {
+          "type": "number"
+        },
+        "paymentStatus": {
+          "type": "string",
+          "enum": ["SUCCESSFUL", "PENDING VERIFICATION", "FAILED"]
+        },
+        "approvalStatus": {
+          "type": "string",
+          "enum": ["APPROVED", "PENDING", "REJECTED"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "ownerUid",
+        "regId",
+        "name",
+        "role",
+        "jerseyName",
+        "jerseyNum",
+        "jerseySize",
+        "mobile",
+        "utrNumber",
+        "amount",
+        "paymentStatus",
+        "approvalStatus",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "AdminMember": {
+      "title": "AdminMember",
+      "description": "Trusted administrator membership marker document.",
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "addedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["email", "addedAt"]
+    }
+  },
+  "firestore": {
+    "/teams/{teamId}": {
+      "schema": { "$ref": "#/entities/Team" },
+      "description": "Publicly readable Morgaon Cricket League franchise teams managed by administrators."
+    },
+    "/teams/{teamId}/roster/{rosterId}": {
+      "schema": { "$ref": "#/entities/TeamRosterPlayer" },
+      "description": "Subcollection of players assigned to each team with jersey numbers 0–999."
+    },
+    "/clubConfig/{configId}": {
+      "schema": { "$ref": "#/entities/ClubConfigSettings" },
+      "description": "Public tournament settings including duplicate jersey restriction flag."
+    },
+    "/publicPlayers/{playerId}": {
+      "schema": { "$ref": "#/entities/PublicPlayer" },
+      "description": "Non-PII approved player gallery cards with jersey numbers 0–999."
+    },
+    "/registrations/{regId}": {
+      "schema": { "$ref": "#/entities/PlayerRegistration" },
+      "description": "Private registration records containing PII and UTR references."
+    },
+    "/admins/{userId}": {
+      "schema": { "$ref": "#/entities/AdminMember" },
+      "description": "Admin role membership lookup collection."
+    }
+  }
+}

@@ -1,0 +1,291 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global Safety Net (Default-Deny)
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // -----------------------------------------------------------------
+    // Global Helper Primitives
+    // -----------------------------------------------------------------
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isAdmin() {
+      return isVerifiedUser() && (
+        request.auth.token.email == 'chavhankrushna98@gmail.com' ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function isValidJerseyNum(val) {
+      return val is string && val.size() >= 1 && val.size() <= 3 && val.matches('^[0-9]{1,3}$');
+    }
+
+    function isValidOptString(data, field, maxLen) {
+      return !(field in data) || (data[field] is string && data[field].size() <= maxLen);
+    }
+
+    // -----------------------------------------------------------------
+    // Entity Validation Blueprints
+    // -----------------------------------------------------------------
+    function isValidTeam(data) {
+      return data.keys().hasAll(['name', 'shortCode', 'ownerName', 'accentKey', 'sortOrder', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly([
+          'name', 'shortCode', 'ownerName', 'captainName', 'viceCaptainName',
+          'accentKey', 'tagline', 'logoDataUrl', 'jerseyDataUrl',
+          'sortOrder', 'createdAt', 'updatedAt'
+        ])
+        && data.name is string && data.name.size() >= 2 && data.name.size() <= 80
+        && data.shortCode is string && data.shortCode.size() >= 2 && data.shortCode.size() <= 6 && data.shortCode.matches('^[A-Z0-9]+$')
+        && data.ownerName is string && data.ownerName.size() >= 2 && data.ownerName.size() <= 80
+        && isValidOptString(data, 'captainName', 80)
+        && isValidOptString(data, 'viceCaptainName', 80)
+        && data.accentKey in ['royal', 'gold', 'crimson', 'emerald', 'teal', 'indigo', 'orange', 'violet', 'sky', 'maroon']
+        && isValidOptString(data, 'tagline', 140)
+        && isValidOptString(data, 'logoDataUrl', 300000)
+        && isValidOptString(data, 'jerseyDataUrl', 300000)
+        && data.sortOrder is number && data.sortOrder >= 0 && data.sortOrder <= 1000
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidRosterPlayer(data) {
+      return data.keys().hasAll(['name', 'jerseyNum', 'role', 'createdAt'])
+        && data.keys().hasOnly(['name', 'jerseyNum', 'role', 'createdAt'])
+        && data.name is string && data.name.size() >= 2 && data.name.size() <= 80
+        && isValidJerseyNum(data.jerseyNum)
+        && data.role in ['Batsman', 'Bowler', 'Wicket Keeper', 'All-Rounder']
+        && data.createdAt is timestamp;
+    }
+
+    function isValidClubConfig(data) {
+      return data.keys().hasAll(['restrictDuplicateJerseyNumbers', 'registrationFee', 'updatedAt'])
+        && data.keys().hasOnly(['restrictDuplicateJerseyNumbers', 'registrationFee', 'updatedAt'])
+        && data.restrictDuplicateJerseyNumbers is bool
+        && data.registrationFee is number && data.registrationFee >= 0 && data.registrationFee <= 100000
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidPublicPlayer(data) {
+      return data.keys().hasAll([
+          'regId', 'name', 'role', 'jerseyName', 'jerseyNum',
+          'jerseySize', 'approvalStatus', 'paymentStatus', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'regId', 'name', 'role', 'jerseyName', 'jerseyNum', 'jerseySize',
+          'experience', 'battingStyle', 'bowlingStyle', 'village', 'dob',
+          'photo', 'approvalStatus', 'paymentStatus', 'updatedAt'
+        ])
+        && data.regId is string && data.regId.size() >= 2 && data.regId.size() <= 32 && data.regId.matches('^[A-Za-z0-9\\-]+$')
+        && data.name is string && data.name.size() >= 2 && data.name.size() <= 80
+        && data.role in ['Batsman', 'Bowler', 'Wicket Keeper', 'All-Rounder']
+        && data.jerseyName is string && data.jerseyName.size() >= 1 && data.jerseyName.size() <= 24
+        && isValidJerseyNum(data.jerseyNum)
+        && data.jerseySize in ['S', 'M', 'L', 'XL', 'XXL', 'XXXL']
+        && isValidOptString(data, 'experience', 32)
+        && isValidOptString(data, 'battingStyle', 32)
+        && isValidOptString(data, 'bowlingStyle', 32)
+        && isValidOptString(data, 'village', 64)
+        && isValidOptString(data, 'dob', 20)
+        && isValidOptString(data, 'photo', 300000)
+        && data.approvalStatus in ['APPROVED', 'PENDING', 'REJECTED']
+        && data.paymentStatus in ['SUCCESSFUL', 'PENDING VERIFICATION', 'FAILED']
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidRegistration(data) {
+      return data.keys().hasAll([
+          'ownerUid', 'regId', 'name', 'role', 'jerseyName', 'jerseyNum',
+          'jerseySize', 'mobile', 'utrNumber', 'amount',
+          'paymentStatus', 'approvalStatus', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'ownerUid', 'regId', 'name', 'role', 'jerseyName', 'jerseyNum',
+          'jerseySize', 'mobile', 'email', 'village', 'utrNumber',
+          'paymentMode', 'amount', 'paymentStatus', 'approvalStatus',
+          'createdAt', 'updatedAt'
+        ])
+        && data.ownerUid is string && data.ownerUid.size() >= 1 && data.ownerUid.size() <= 128 && data.ownerUid.matches('^[a-zA-Z0-9_\\-]+$')
+        && data.regId is string && data.regId.size() >= 2 && data.regId.size() <= 32 && data.regId.matches('^[A-Za-z0-9\\-]+$')
+        && data.name is string && data.name.size() >= 2 && data.name.size() <= 80
+        && data.role in ['Batsman', 'Bowler', 'Wicket Keeper', 'All-Rounder']
+        && data.jerseyName is string && data.jerseyName.size() >= 1 && data.jerseyName.size() <= 24
+        && isValidJerseyNum(data.jerseyNum)
+        && data.jerseySize in ['S', 'M', 'L', 'XL', 'XXL', 'XXXL']
+        && data.mobile is string && data.mobile.size() >= 10 && data.mobile.size() <= 15 && data.mobile.matches('^[0-9]{10,15}$')
+        && isValidOptString(data, 'email', 120)
+        && isValidOptString(data, 'village', 80)
+        && data.utrNumber is string && data.utrNumber.size() >= 6 && data.utrNumber.size() <= 40 && data.utrNumber.matches('^[A-Za-z0-9]+$')
+        && isValidOptString(data, 'paymentMode', 40)
+        && data.amount is number && data.amount >= 0 && data.amount <= 100000
+        && data.paymentStatus in ['SUCCESSFUL', 'PENDING VERIFICATION', 'FAILED']
+        && data.approvalStatus in ['APPROVED', 'PENDING', 'REJECTED']
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    // -----------------------------------------------------------------
+    // Teams & Roster (Public Read, Admin Write)
+    // -----------------------------------------------------------------
+    match /teams/{teamId} {
+      allow get: if isValidId(teamId);
+      allow list: if resource.data.sortOrder >= 0;
+
+      allow create: if isAdmin()
+        && isValidId(teamId)
+        && isValidTeam(incoming())
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+
+      allow update: if isAdmin()
+        && isValidId(teamId)
+        && isValidTeam(incoming())
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'name', 'shortCode', 'ownerName', 'captainName', 'viceCaptainName',
+          'accentKey', 'tagline', 'logoDataUrl', 'jerseyDataUrl',
+          'sortOrder', 'updatedAt'
+        ]);
+
+      allow delete: if isAdmin() && isValidId(teamId);
+
+      // Master Gate on Roster Subcollection
+      match /roster/{rosterId} {
+        allow get: if isValidId(teamId) && isValidId(rosterId);
+        allow list: if resource.data.jerseyNum is string;
+
+        allow create: if isAdmin()
+          && isValidId(teamId)
+          && isValidId(rosterId)
+          && isValidRosterPlayer(incoming())
+          && incoming().createdAt == request.time
+          && exists(/databases/$(database)/documents/teams/$(teamId));
+
+        allow update: if isAdmin()
+          && isValidId(teamId)
+          && isValidId(rosterId)
+          && isValidRosterPlayer(incoming())
+          && incoming().createdAt == existing().createdAt
+          && exists(/databases/$(database)/documents/teams/$(teamId))
+          && incoming().diff(existing()).affectedKeys().hasOnly(['name', 'jerseyNum', 'role']);
+
+        allow delete: if isAdmin()
+          && isValidId(teamId)
+          && isValidId(rosterId);
+      }
+    }
+
+    // -----------------------------------------------------------------
+    // Public Club Config (Duplicate Jersey Restriction Toggle, Fee)
+    // -----------------------------------------------------------------
+    match /clubConfig/{configId} {
+      allow get: if isValidId(configId);
+      allow list: if false;
+
+      allow create: if isAdmin()
+        && isValidId(configId)
+        && isValidClubConfig(incoming())
+        && incoming().updatedAt == request.time;
+
+      allow update: if isAdmin()
+        && isValidId(configId)
+        && isValidClubConfig(incoming())
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'restrictDuplicateJerseyNumbers', 'registrationFee', 'updatedAt'
+        ]);
+
+      allow delete: if false;
+    }
+
+    // -----------------------------------------------------------------
+    // Public Approved Player Gallery (Non-PII)
+    // -----------------------------------------------------------------
+    match /publicPlayers/{playerId} {
+      allow get: if isValidId(playerId);
+      allow list: if resource.data.approvalStatus == 'APPROVED';
+
+      allow create: if isAdmin()
+        && isValidId(playerId)
+        && isValidPublicPlayer(incoming())
+        && incoming().updatedAt == request.time;
+
+      allow update: if isAdmin()
+        && isValidId(playerId)
+        && isValidPublicPlayer(incoming())
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'regId', 'name', 'role', 'jerseyName', 'jerseyNum', 'jerseySize',
+          'experience', 'battingStyle', 'bowlingStyle', 'village', 'dob',
+          'photo', 'approvalStatus', 'paymentStatus', 'updatedAt'
+        ]);
+
+      allow delete: if isAdmin() && isValidId(playerId);
+    }
+
+    // -----------------------------------------------------------------
+    // Private Player Registrations (PII Isolated)
+    // -----------------------------------------------------------------
+    match /registrations/{regId} {
+      allow get: if isValidId(regId) && (isAdmin() || (isVerifiedUser() && existing().ownerUid == request.auth.uid));
+      allow list: if isAdmin() || (isVerifiedUser() && resource.data.ownerUid == request.auth.uid);
+
+      allow create: if isVerifiedUser()
+        && isValidId(regId)
+        && isValidRegistration(incoming())
+        && incoming().ownerUid == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && (
+          isAdmin() || (
+            incoming().paymentStatus == 'PENDING VERIFICATION'
+            && incoming().approvalStatus == 'PENDING'
+          )
+        );
+
+      allow update: if isAdmin()
+        && isValidId(regId)
+        && isValidRegistration(incoming())
+        && incoming().ownerUid == existing().ownerUid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'paymentStatus', 'approvalStatus', 'jerseyNum', 'jerseyName',
+          'jerseySize', 'role', 'updatedAt'
+        ]);
+
+      allow delete: if isAdmin() && isValidId(regId);
+    }
+
+    // -----------------------------------------------------------------
+    // Admins Membership Lookup
+    // -----------------------------------------------------------------
+    match /admins/{userId} {
+      allow get: if isValidId(userId) && (isAdmin() || (isVerifiedUser() && request.auth.uid == userId));
+      allow list: if isAdmin();
+      allow create, update, delete: if isAdmin() && isValidId(userId) && incoming().email is string && incoming().email.size() <= 120;
+    }
+  }
+}
